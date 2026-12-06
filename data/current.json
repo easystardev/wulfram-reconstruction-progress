@@ -1,10 +1,10 @@
 {
- "generated_utc": "2026-11-23T21:29:41+00:00",
+ "generated_utc": "2026-12-06T00:45:40+00:00",
  "schema": "wulfram-progress/1",
  "note": "Progress metrics only; the reconstruction itself is not published here.",
  "snapshot": {
-  "date": "2026-11-07T07:45:12-06:00",
-  "subject": "Promote rw49: plain single [fn] (+1 fn / +39 B)",
+  "date": "2026-11-24T07:17:29-06:00",
+  "subject": "Preservation lane 1: byte-exact checkout, current metric, portable paths",
   "verified_functions": 2559,
   "verified_bytes": 404636,
   "denominator_functions": 4392,
@@ -370,32 +370,32 @@
     "classes": 15
    },
    "whole_link_exact": {
-    "functions": 2350,
-    "bytes": 320035,
-    "percent_bytes": 32.443,
-    "percent_functions": 53.506
+    "functions": 2419,
+    "bytes": 331734,
+    "percent_bytes": 33.629,
+    "percent_functions": 55.077
    },
    "wle_class": {
-    "functions": 97,
-    "bytes": 13093
+    "functions": 142,
+    "bytes": 20844
    },
    "with_reloc_identity": {
-    "functions": 2365,
-    "bytes": 321804,
-    "percent_bytes": 32.622
+    "functions": 2434,
+    "bytes": 333503,
+    "percent_bytes": 33.808
    },
    "coverage": {
     "linked_functions": 4366,
-    "real_source": 3577,
-    "unpublished_drafts": 971,
-    "stubs": 789,
-    "percent_functions": 81.929
+    "real_source": 3925,
+    "unpublished_drafts": 1319,
+    "stubs": 441,
+    "percent_functions": 89.899
    },
    "fuzzy": {
-    "A": 0.6103,
-    "B": 0.6349
+    "A": 0.6801,
+    "B": 0.7024
    },
-   "as_of": "2026-11-23"
+   "as_of": "2026-12-05"
   }
  },
  "exceptions": {

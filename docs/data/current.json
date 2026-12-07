@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-06T00:45:40+00:00",
+ "generated_utc": "2026-12-07T01:52:38+00:00",
  "schema": "wulfram-progress/1",
  "note": "Progress metrics only; the reconstruction itself is not published here.",
  "snapshot": {
@@ -370,30 +370,30 @@
     "classes": 15
    },
    "whole_link_exact": {
-    "functions": 2419,
-    "bytes": 331734,
-    "percent_bytes": 33.629,
-    "percent_functions": 55.077
+    "functions": 2431,
+    "bytes": 333707,
+    "percent_bytes": 33.829,
+    "percent_functions": 55.351
    },
    "wle_class": {
     "functions": 142,
     "bytes": 20844
    },
    "with_reloc_identity": {
-    "functions": 2434,
-    "bytes": 333503,
-    "percent_bytes": 33.808
+    "functions": 2446,
+    "bytes": 335476,
+    "percent_bytes": 34.008
    },
    "coverage": {
     "linked_functions": 4366,
-    "real_source": 3925,
-    "unpublished_drafts": 1319,
-    "stubs": 441,
-    "percent_functions": 89.899
+    "real_source": 3930,
+    "unpublished_drafts": 1324,
+    "stubs": 436,
+    "percent_functions": 90.014
    },
    "fuzzy": {
-    "A": 0.6801,
-    "B": 0.7024
+    "A": 0.6817,
+    "B": 0.7038
    },
    "as_of": "2026-12-05"
   }

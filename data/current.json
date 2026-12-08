@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-08T06:28:07+00:00",
+ "generated_utc": "2026-12-08T08:01:55+00:00",
  "schema": "wulfram-progress/1",
  "note": "Progress metrics only; the reconstruction itself is not published here.",
  "snapshot": {
@@ -370,19 +370,19 @@
     "classes": 15
    },
    "whole_link_exact": {
-    "functions": 2614,
-    "bytes": 373332,
-    "percent_bytes": 37.846,
-    "percent_functions": 59.517
+    "functions": 2626,
+    "bytes": 374365,
+    "percent_bytes": 37.951,
+    "percent_functions": 59.791
    },
    "wle_class": {
     "functions": 142,
     "bytes": 20844
    },
    "with_reloc_identity": {
-    "functions": 2645,
-    "bytes": 379882,
-    "percent_bytes": 38.51
+    "functions": 2658,
+    "bytes": 381027,
+    "percent_bytes": 38.626
    },
    "coverage": {
     "linked_functions": 4366,
@@ -392,37 +392,37 @@
     "percent_functions": 90.014
    },
    "fuzzy": {
-    "A": 0.6826,
-    "B": 0.7161
+    "A": 0.6829,
+    "B": 0.7164
    },
    "as_of": "2026-12-05"
   },
   "lead": {
-   "date": "2026-12-08T00:27:38-06:00",
-   "functions": 2842,
-   "bytes": 447368,
-   "percent": 45.351,
+   "date": "2026-12-08T02:01:28-06:00",
+   "functions": 2853,
+   "bytes": 448319,
+   "percent": 45.448,
    "denominator_functions": 4392,
    "denominator_bytes": 986454,
    "verified_functions": 2559,
    "verified_bytes": 404636,
    "verified_percent": 41.019,
-   "whole_program_only_functions": 283,
-   "whole_program_only_bytes": 42732,
+   "whole_program_only_functions": 294,
+   "whole_program_only_bytes": 43683,
    "bytes_by_subsystem": {
     "Game/Simulation": 79992,
-    "System/Graphics": 76774,
-    "Game/View": 70898,
-    "System/Core": 41216,
-    "Game/Session": 31029,
+    "System/Graphics": 77061,
+    "Game/View": 71110,
+    "System/Core": 41263,
+    "Game/Session": 31044,
     "System/Network": 23241,
-    "System/UI": 22342,
+    "System/UI": 22472,
     "AppInit/AppCore": 17157,
-    "Tools/InGameEditors": 15643,
+    "Tools/InGameEditors": 15669,
     "System/Platform": 13418,
     "Tools/Debug": 11934,
     "System/Input": 8448,
-    "System/Audio": 7528,
+    "System/Audio": 7762,
     "Game/Data": 7504,
     "Services": 5737,
     "Tools": 3702,
@@ -451,9 +451,9 @@
      "verified_bytes": 53038,
      "functions": 282,
      "verified_functions": 249,
-     "percent": 81.06,
-     "byte_exact_bytes": 54171,
-     "byte_exact_functions": 258,
+     "percent": 81.225,
+     "byte_exact_bytes": 54281,
+     "byte_exact_functions": 260,
      "verified_percent": 79.365
     },
     "view.screens": {
@@ -471,9 +471,9 @@
      "verified_bytes": 14697,
      "functions": 250,
      "verified_functions": 99,
-     "percent": 29.989,
-     "byte_exact_bytes": 17390,
-     "byte_exact_functions": 119,
+     "percent": 30.034,
+     "byte_exact_bytes": 17416,
+     "byte_exact_functions": 120,
      "verified_percent": 25.345
     },
     "core.debug": {
@@ -511,9 +511,9 @@
      "verified_bytes": 16299,
      "functions": 329,
      "verified_functions": 145,
-     "percent": 40.047,
-     "byte_exact_bytes": 22342,
-     "byte_exact_functions": 192,
+     "percent": 40.28,
+     "byte_exact_bytes": 22472,
+     "byte_exact_functions": 193,
      "verified_percent": 29.215
     },
     "sim.physics": {
@@ -531,9 +531,9 @@
      "verified_bytes": 5520,
      "functions": 140,
      "verified_functions": 43,
-     "percent": 33.335,
-     "byte_exact_bytes": 12812,
-     "byte_exact_functions": 67,
+     "percent": 33.541,
+     "byte_exact_bytes": 12891,
+     "byte_exact_functions": 68,
      "verified_percent": 14.362
     },
     "sim.collision": {
@@ -561,9 +561,9 @@
      "verified_bytes": 4623,
      "functions": 116,
      "verified_functions": 26,
-     "percent": 20.759,
-     "byte_exact_bytes": 6364,
-     "byte_exact_functions": 42,
+     "percent": 21.193,
+     "byte_exact_bytes": 6497,
+     "byte_exact_functions": 44,
      "verified_percent": 15.08
     },
     "core.concurrency": {
@@ -601,9 +601,9 @@
      "verified_bytes": 8037,
      "functions": 126,
      "verified_functions": 66,
-     "percent": 44.928,
-     "byte_exact_bytes": 10781,
-     "byte_exact_functions": 81,
+     "percent": 45.666,
+     "byte_exact_bytes": 10958,
+     "byte_exact_functions": 82,
      "verified_percent": 33.493
     },
     "net.replication": {
@@ -671,9 +671,9 @@
      "verified_bytes": 9302,
      "functions": 86,
      "verified_functions": 63,
-     "percent": 68.211,
-     "byte_exact_bytes": 9553,
-     "byte_exact_functions": 64,
+     "percent": 68.318,
+     "byte_exact_bytes": 9568,
+     "byte_exact_functions": 65,
      "verified_percent": 66.419
     },
     "input.devices": {
@@ -701,9 +701,9 @@
      "verified_bytes": 8988,
      "functions": 125,
      "verified_functions": 102,
-     "percent": 77.27,
-     "byte_exact_bytes": 9291,
-     "byte_exact_functions": 104,
+     "percent": 77.661,
+     "byte_exact_bytes": 9338,
+     "byte_exact_functions": 105,
      "verified_percent": 74.75
     },
     "session.lifecycle": {
@@ -771,9 +771,9 @@
      "verified_bytes": 2012,
      "functions": 38,
      "verified_functions": 17,
-     "percent": 54.854,
-     "byte_exact_bytes": 2859,
-     "byte_exact_functions": 28,
+     "percent": 59.344,
+     "byte_exact_bytes": 3093,
+     "byte_exact_functions": 29,
      "verified_percent": 38.603
     },
     "crypto.hash": {

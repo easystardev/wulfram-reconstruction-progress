@@ -17,15 +17,15 @@ The raw numbers are in [`data/`](data), and every change to the measurement is l
 
 | Metric | Value | What it counts |
 |---|---:|---|
-| **Byte-exact (any accepted proof)** | **45.35%** | 2,842 functions, 447,368 of 986,454 first-party target bytes: every verified function plus 283 functions (42,732 bytes) that are exact when the entire program is compiled and linked together but are not yet verified; each function counted once. This line leads the charts |
+| **Byte-exact (any accepted proof)** | **45.45%** | 2,853 functions, 448,319 of 986,454 first-party target bytes: every verified function plus 294 functions (43,683 bytes) that are exact when the entire program is compiled and linked together but are not yet verified; each function counted once. This line leads the charts |
 | Campaign verified bytes | 41.02% | 2,559 functions, 404,636 of 986,454 first-party target bytes |
 | First-party, library rows excluded | 42.70% | 404,636 of 947,693 bytes, with the rows found to be library code moved out of the denominator |
 | **Library-exact** (separate line) | 86.1% | 260,606 of 302,789 bytes of statically linked library code; 1,200 more bytes pending |
 | Strict only (no provisional rules) | 36.90% | 2,409 functions; the other 150 counted functions (40,636 bytes) rely on a provisional evidence rule |
-| **Exact in the whole-program build** | **37.85%** | 2,614 functions (59.5% of functions), exact when the entire program is compiled and linked together; includes 142 not-yet-verified functions certified this way with full mutation controls (reported separately, never added to verified bytes) |
-| Whole-program, counting body-proven call targets | 38.51% | 2,645 functions; also counts a function whose only difference is a call or reference to a symbol of another name, when that target is itself exact at the same address (a scorer rule, reported on its own line) |
+| **Exact in the whole-program build** | **37.95%** | 2,626 functions (59.8% of functions), exact when the entire program is compiled and linked together; includes 142 not-yet-verified functions certified this way with full mutation controls (reported separately, never added to verified bytes) |
+| Whole-program, counting body-proven call targets | 38.63% | 2,658 functions; also counts a function whose only difference is a call or reference to a symbol of another name, when that target is itself exact at the same address (a scorer rule, reported on its own line) |
 | Functions with real source | 90.0% | 3,930 of 4,366 functions in the whole-program build (1,324 are compiling drafts, not yet matched); 436 are still placeholders |
-| First-party code still to do | 500,325 bytes | not yet byte-exact under any accepted proof, library rows excluded; broken down under "What's left" below |
+| First-party code still to do | 499,374 bytes | not yet byte-exact under any accepted proof, library rows excluded; broken down under "What's left" below |
 
 The lead line, byte-exact under any accepted proof, is the union of the verified functions and the functions exact in the whole-program build. It is tracked from 2026-11-15, the first whole-program build still on record; before that date it coincides with campaign verified bytes. A function that stops being exact in a later whole-program build leaves it again. Nothing is added to campaign verified bytes, which are from the verified snapshot of 2026-11-24.
 The campaign figure started at 0.27% on 2026-09-11, when this measurement was adopted.

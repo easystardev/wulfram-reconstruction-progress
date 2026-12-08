@@ -1,30 +1,30 @@
 {
- "generated_utc": "2026-12-08T06:28:07+00:00",
+ "generated_utc": "2026-12-08T08:01:55+00:00",
  "schema": "wulfram-progress/1",
  "note": "Progress metrics only; the reconstruction itself is not published here.",
  "as_of_rebuild_snapshot": "current verified-bytes snapshot",
  "census_date": "2026-11-07",
  "first_party_denominator_bytes": 947693,
  "first_party_verified_bytes": 404636,
- "first_party_byte_exact_any_proof_bytes": 447368,
- "remaining_first_party_bytes": 500325,
- "classified_by_census_bytes": 439402,
+ "first_party_byte_exact_any_proof_bytes": 448319,
+ "remaining_first_party_bytes": 499374,
+ "classified_by_census_bytes": 438464,
  "overlap_or_drift_bytes": 0,
  "buckets": [
   {
    "key": "plain_singles",
    "label": "Plain singles",
-   "functions": 184,
-   "bytes": 104427,
-   "percent_of_remaining_first_party": 20.87,
+   "functions": 183,
+   "bytes": 104317,
+   "percent_of_remaining_first_party": 20.89,
    "by_class": {
     "census plain-single track": {
      "functions": 5,
      "bytes": 2187
     },
     "worth a singles wave": {
-     "functions": 115,
-     "bytes": 20852
+     "functions": 114,
+     "bytes": 20755
     },
     "other single candidates": {
      "functions": 64,
@@ -32,7 +32,7 @@
     },
     "outside the census filters (residual)": {
      "functions": null,
-     "bytes": 60923
+     "bytes": 60910
     }
    }
   },
@@ -41,7 +41,7 @@
    "label": "Closed clusters",
    "functions": 217,
    "bytes": 94514,
-   "percent_of_remaining_first_party": 18.89,
+   "percent_of_remaining_first_party": 18.93,
    "by_class": {
     "1 member": {
      "functions": 13,
@@ -68,26 +68,26 @@
   {
    "key": "frame_alignment",
    "label": "Frame / alignment classes",
-   "functions": 152,
-   "bytes": 53310,
-   "percent_of_remaining_first_party": 10.66,
+   "functions": 151,
+   "bytes": 53263,
+   "percent_of_remaining_first_party": 10.67,
    "by_class": {
     "single function": {
      "functions": 46,
      "bytes": 20808
     },
     "multi-member": {
-     "functions": 106,
-     "bytes": 32502
+     "functions": 105,
+     "bytes": 32455
     }
    }
   },
   {
    "key": "interlinked",
    "label": "Interlinked code",
-   "functions": 702,
-   "bytes": 245717,
-   "percent_of_remaining_first_party": 49.11,
+   "functions": 695,
+   "bytes": 245157,
+   "percent_of_remaining_first_party": 49.09,
    "by_class": {},
    "subsections": [
     {
@@ -95,7 +95,7 @@
      "area": "HUD & targeting",
      "functions": 68,
      "bytes": 33233,
-     "percent_of_remaining_first_party": 6.64,
+     "percent_of_remaining_first_party": 6.65,
      "verified_since_census_bytes": 2037,
      "percent_done_since_census": 5.8,
      "hubs_waited_on": 39
@@ -103,11 +103,11 @@
     {
      "label": "Interlinked: In-game editors",
      "area": "In-game editors",
-     "functions": 76,
-     "bytes": 27358,
+     "functions": 75,
+     "bytes": 27332,
      "percent_of_remaining_first_party": 5.47,
-     "verified_since_census_bytes": 1957,
-     "percent_done_since_census": 6.7,
+     "verified_since_census_bytes": 1983,
+     "percent_done_since_census": 6.8,
      "hubs_waited_on": 59
     },
     {
@@ -115,7 +115,7 @@
      "area": "3D rendering & camera",
      "functions": 76,
      "bytes": 22470,
-     "percent_of_remaining_first_party": 4.49,
+     "percent_of_remaining_first_party": 4.5,
      "verified_since_census_bytes": 1979,
      "percent_done_since_census": 8.1,
      "hubs_waited_on": 36
@@ -125,7 +125,7 @@
      "area": "Game screens & states",
      "functions": 56,
      "bytes": 21351,
-     "percent_of_remaining_first_party": 4.27,
+     "percent_of_remaining_first_party": 4.28,
      "verified_since_census_bytes": 867,
      "percent_done_since_census": 3.9,
      "hubs_waited_on": 46
@@ -133,31 +133,31 @@
     {
      "label": "Interlinked: Visual effects",
      "area": "Visual effects",
-     "functions": 63,
-     "bytes": 20549,
-     "percent_of_remaining_first_party": 4.11,
-     "verified_since_census_bytes": 1574,
-     "percent_done_since_census": 7.1,
-     "hubs_waited_on": 36
+     "functions": 61,
+     "bytes": 20416,
+     "percent_of_remaining_first_party": 4.09,
+     "verified_since_census_bytes": 1707,
+     "percent_done_since_census": 7.7,
+     "hubs_waited_on": 35
     },
     {
      "label": "Interlinked: Social, chat & lobby",
      "area": "Social, chat & lobby",
-     "functions": 24,
-     "bytes": 20170,
-     "percent_of_remaining_first_party": 4.03,
-     "verified_since_census_bytes": 516,
-     "percent_done_since_census": 2.5,
+     "functions": 23,
+     "bytes": 20040,
+     "percent_of_remaining_first_party": 4.01,
+     "verified_since_census_bytes": 646,
+     "percent_done_since_census": 3.1,
      "hubs_waited_on": 20
     },
     {
      "label": "Interlinked: Map & tactical view",
      "area": "Map & tactical view",
-     "functions": 53,
-     "bytes": 17282,
-     "percent_of_remaining_first_party": 3.45,
-     "verified_since_census_bytes": 4459,
-     "percent_done_since_census": 20.5,
+     "functions": 52,
+     "bytes": 17203,
+     "percent_of_remaining_first_party": 3.44,
+     "verified_since_census_bytes": 4538,
+     "percent_done_since_census": 20.9,
      "hubs_waited_on": 33
     },
     {
@@ -165,7 +165,7 @@
      "area": "UI widgets & menus",
      "functions": 66,
      "bytes": 16713,
-     "percent_of_remaining_first_party": 3.34,
+     "percent_of_remaining_first_party": 3.35,
      "verified_since_census_bytes": 3853,
      "percent_done_since_census": 18.7,
      "hubs_waited_on": 42
@@ -183,11 +183,11 @@
     {
      "label": "Interlinked: Networking",
      "area": "Networking",
-     "functions": 32,
-     "bytes": 10571,
+     "functions": 31,
+     "bytes": 10556,
      "percent_of_remaining_first_party": 2.11,
-     "verified_since_census_bytes": 809,
-     "percent_done_since_census": 7.1,
+     "verified_since_census_bytes": 824,
+     "percent_done_since_census": 7.2,
      "hubs_waited_on": 13
     },
     {
@@ -195,20 +195,10 @@
      "area": "Debug tools & console",
      "functions": 23,
      "bytes": 10165,
-     "percent_of_remaining_first_party": 2.03,
+     "percent_of_remaining_first_party": 2.04,
      "verified_since_census_bytes": 175,
      "percent_done_since_census": 1.7,
      "hubs_waited_on": 12
-    },
-    {
-     "label": "Interlinked: Textures & images",
-     "area": "Textures & images",
-     "functions": 26,
-     "bytes": 7482,
-     "percent_of_remaining_first_party": 1.5,
-     "verified_since_census_bytes": 1177,
-     "percent_done_since_census": 13.6,
-     "hubs_waited_on": 14
     },
     {
      "label": "Interlinked: Startup & config",
@@ -221,11 +211,21 @@
      "hubs_waited_on": 9
     },
     {
+     "label": "Interlinked: Textures & images",
+     "area": "Textures & images",
+     "functions": 25,
+     "bytes": 7305,
+     "percent_of_remaining_first_party": 1.46,
+     "verified_since_census_bytes": 1354,
+     "percent_done_since_census": 15.6,
+     "hubs_waited_on": 13
+    },
+    {
      "label": "Interlinked: Input & controls",
      "area": "Input & controls",
      "functions": 33,
      "bytes": 6470,
-     "percent_of_remaining_first_party": 1.29,
+     "percent_of_remaining_first_party": 1.3,
      "verified_since_census_bytes": 382,
      "percent_done_since_census": 5.6,
      "hubs_waited_on": 22
@@ -292,18 +292,18 @@
     }
    ],
    "hubs_total_distinct": 231,
-   "subsections_bytes_sum": 245717
+   "subsections_bytes_sum": 245157
   },
   {
    "key": "policy_held",
    "label": "Policy-held",
-   "functions": 12,
-   "bytes": 2357,
-   "percent_of_remaining_first_party": 0.47,
+   "functions": 11,
+   "bytes": 2123,
+   "percent_of_remaining_first_party": 0.43,
    "by_class": {
     "reserved by another lane or awaiting an ABI ruling": {
-     "functions": 11,
-     "bytes": 2344
+     "functions": 10,
+     "bytes": 2110
     },
     "proven but not countable under current rules": {
      "functions": 1,

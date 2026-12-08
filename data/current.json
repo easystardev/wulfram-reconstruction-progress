@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-08T03:57:57+00:00",
+ "generated_utc": "2026-12-08T04:43:34+00:00",
  "schema": "wulfram-progress/1",
  "note": "Progress metrics only; the reconstruction itself is not published here.",
  "snapshot": {
@@ -370,19 +370,19 @@
     "classes": 15
    },
    "whole_link_exact": {
-    "functions": 2593,
-    "bytes": 370032,
-    "percent_bytes": 37.511,
-    "percent_functions": 59.039
+    "functions": 2601,
+    "bytes": 371146,
+    "percent_bytes": 37.624,
+    "percent_functions": 59.221
    },
    "wle_class": {
     "functions": 142,
     "bytes": 20844
    },
    "with_reloc_identity": {
-    "functions": 2626,
-    "bytes": 376831,
-    "percent_bytes": 38.201
+    "functions": 2634,
+    "bytes": 377945,
+    "percent_bytes": 38.313
    },
    "coverage": {
     "linked_functions": 4366,
@@ -392,41 +392,41 @@
     "percent_functions": 90.014
    },
    "fuzzy": {
-    "A": 0.6824,
-    "B": 0.7159
+    "A": 0.6826,
+    "B": 0.7161
    },
    "as_of": "2026-12-05"
   },
   "lead": {
-   "date": "2026-12-07T21:57:17-06:00",
-   "functions": 2821,
-   "bytes": 444068,
-   "percent": 45.017,
+   "date": "2026-12-07T22:43:13-06:00",
+   "functions": 2829,
+   "bytes": 445182,
+   "percent": 45.13,
    "denominator_functions": 4392,
    "denominator_bytes": 986454,
    "verified_functions": 2559,
    "verified_bytes": 404636,
    "verified_percent": 41.019,
-   "whole_program_only_functions": 262,
-   "whole_program_only_bytes": 39432,
+   "whole_program_only_functions": 270,
+   "whole_program_only_bytes": 40546,
    "bytes_by_subsystem": {
     "Game/Simulation": 79903,
-    "System/Graphics": 76511,
-    "Game/View": 69643,
+    "System/Graphics": 76774,
+    "Game/View": 70029,
     "System/Core": 41187,
     "Game/Session": 31029,
     "System/Network": 23241,
-    "System/UI": 21772,
+    "System/UI": 21889,
     "AppInit/AppCore": 17157,
     "Tools/InGameEditors": 15451,
     "System/Platform": 13418,
     "Tools/Debug": 11540,
     "System/Input": 8288,
+    "System/Audio": 7528,
     "Game/Data": 7504,
-    "System/Audio": 7311,
     "Services": 5737,
     "Tools": 3702,
-    "Game": 3414,
+    "Game": 3545,
     "System": 2589,
     "GUESS3": 1623,
     "Game/Common": 1217,
@@ -441,9 +441,9 @@
      "verified_bytes": 16713,
      "functions": 234,
      "verified_functions": 99,
-     "percent": 27.446,
-     "byte_exact_bytes": 19137,
-     "byte_exact_functions": 117,
+     "percent": 27.819,
+     "byte_exact_bytes": 19397,
+     "byte_exact_functions": 118,
      "verified_percent": 23.97
     },
     "gfx.backend": {
@@ -511,9 +511,9 @@
      "verified_bytes": 16299,
      "functions": 329,
      "verified_functions": 145,
-     "percent": 39.025,
-     "byte_exact_bytes": 21772,
-     "byte_exact_functions": 189,
+     "percent": 39.235,
+     "byte_exact_bytes": 21889,
+     "byte_exact_functions": 191,
      "verified_percent": 29.215
     },
     "sim.physics": {
@@ -601,9 +601,9 @@
      "verified_bytes": 8037,
      "functions": 126,
      "verified_functions": 66,
-     "percent": 43.832,
-     "byte_exact_bytes": 10518,
-     "byte_exact_functions": 80,
+     "percent": 44.928,
+     "byte_exact_bytes": 10781,
+     "byte_exact_functions": 81,
      "verified_percent": 33.493
     },
     "net.replication": {
@@ -721,9 +721,9 @@
      "verified_bytes": 1636,
      "functions": 44,
      "verified_functions": 10,
-     "percent": 30.004,
-     "byte_exact_bytes": 2370,
-     "byte_exact_functions": 15,
+     "percent": 31.662,
+     "byte_exact_bytes": 2501,
+     "byte_exact_functions": 16,
      "verified_percent": 20.711
     },
     "platform.window": {
@@ -751,9 +751,9 @@
      "verified_bytes": 867,
      "functions": 30,
      "verified_functions": 10,
-     "percent": 16.594,
-     "byte_exact_bytes": 1068,
-     "byte_exact_functions": 12,
+     "percent": 18.552,
+     "byte_exact_bytes": 1194,
+     "byte_exact_functions": 13,
      "verified_percent": 13.471
     },
     "view.comms": {
@@ -771,9 +771,9 @@
      "verified_bytes": 2012,
      "functions": 38,
      "verified_functions": 17,
-     "percent": 50.691,
-     "byte_exact_bytes": 2642,
-     "byte_exact_functions": 26,
+     "percent": 54.854,
+     "byte_exact_bytes": 2859,
+     "byte_exact_functions": 28,
      "verified_percent": 38.603
     },
     "crypto.hash": {

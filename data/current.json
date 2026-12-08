@@ -1,10 +1,10 @@
 {
- "generated_utc": "2026-12-08T13:57:12+00:00",
+ "generated_utc": "2026-12-08T19:59:16+00:00",
  "schema": "wulfram-progress/1",
  "note": "Progress metrics only; the reconstruction itself is not published here.",
  "snapshot": {
-  "date": "2026-11-24T07:17:29-06:00",
-  "subject": "Preservation lane 1: byte-exact checkout, current metric, portable paths",
+  "date": "2026-12-08T13:57:34-06:00",
+  "subject": "Correct four published declarations the image disproves (ruling DECIDED-2026-12-08 item 2)",
   "verified_functions": 2559,
   "verified_bytes": 404636,
   "denominator_functions": 4392,
@@ -370,19 +370,19 @@
     "classes": 15
    },
    "whole_link_exact": {
-    "functions": 2641,
-    "bytes": 375446,
-    "percent_bytes": 38.06,
-    "percent_functions": 60.132
+    "functions": 2643,
+    "bytes": 376076,
+    "percent_bytes": 38.124,
+    "percent_functions": 60.178
    },
    "wle_class": {
     "functions": 142,
     "bytes": 20844
    },
    "with_reloc_identity": {
-    "functions": 2673,
-    "bytes": 382108,
-    "percent_bytes": 38.736
+    "functions": 2675,
+    "bytes": 382738,
+    "percent_bytes": 38.799
    },
    "coverage": {
     "linked_functions": 4366,
@@ -392,31 +392,31 @@
     "percent_functions": 90.014
    },
    "fuzzy": {
-    "A": 0.6847,
-    "B": 0.7182
+    "A": 0.6842,
+    "B": 0.7177
    },
    "as_of": "2026-12-05"
   },
   "lead": {
-   "date": "2026-12-08T07:55:58-06:00",
-   "functions": 2868,
-   "bytes": 449400,
-   "percent": 45.557,
+   "date": "2026-12-08T13:58:22-06:00",
+   "functions": 2870,
+   "bytes": 450030,
+   "percent": 45.621,
    "denominator_functions": 4392,
    "denominator_bytes": 986454,
    "verified_functions": 2559,
    "verified_bytes": 404636,
    "verified_percent": 41.019,
-   "whole_program_only_functions": 309,
-   "whole_program_only_bytes": 44764,
+   "whole_program_only_functions": 311,
+   "whole_program_only_bytes": 45394,
    "bytes_by_subsystem": {
     "Game/Simulation": 80254,
-    "System/Graphics": 76973,
+    "System/Graphics": 77061,
     "Game/View": 71449,
     "System/Core": 41263,
     "Game/Session": 31044,
     "System/Network": 23241,
-    "System/UI": 22472,
+    "System/UI": 23014,
     "AppInit/AppCore": 17157,
     "Tools/InGameEditors": 15996,
     "System/Platform": 13418,
@@ -451,9 +451,9 @@
      "verified_bytes": 53038,
      "functions": 282,
      "verified_functions": 249,
-     "percent": 81.093,
-     "byte_exact_bytes": 54193,
-     "byte_exact_functions": 259,
+     "percent": 81.225,
+     "byte_exact_bytes": 54281,
+     "byte_exact_functions": 260,
      "verified_percent": 79.365
     },
     "view.screens": {
@@ -511,9 +511,9 @@
      "verified_bytes": 16299,
      "functions": 329,
      "verified_functions": 145,
-     "percent": 40.28,
-     "byte_exact_bytes": 22472,
-     "byte_exact_functions": 193,
+     "percent": 41.251,
+     "byte_exact_bytes": 23014,
+     "byte_exact_functions": 194,
      "verified_percent": 29.215
     },
     "sim.physics": {

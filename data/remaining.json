@@ -1,14 +1,14 @@
 {
- "generated_utc": "2026-12-08T13:57:12+00:00",
+ "generated_utc": "2026-12-08T19:59:16+00:00",
  "schema": "wulfram-progress/1",
  "note": "Progress metrics only; the reconstruction itself is not published here.",
  "as_of_rebuild_snapshot": "current verified-bytes snapshot",
  "census_date": "2026-11-07",
  "first_party_denominator_bytes": 947693,
  "first_party_verified_bytes": 404636,
- "first_party_byte_exact_any_proof_bytes": 449400,
- "remaining_first_party_bytes": 498293,
- "classified_by_census_bytes": 437404,
+ "first_party_byte_exact_any_proof_bytes": 450030,
+ "remaining_first_party_bytes": 497663,
+ "classified_by_census_bytes": 436774,
  "overlap_or_drift_bytes": 0,
  "buckets": [
   {
@@ -16,7 +16,7 @@
    "label": "Plain singles",
    "functions": 182,
    "bytes": 104216,
-   "percent_of_remaining_first_party": 20.91,
+   "percent_of_remaining_first_party": 20.94,
    "by_class": {
     "census plain-single track": {
      "functions": 5,
@@ -41,7 +41,7 @@
    "label": "Closed clusters",
    "functions": 217,
    "bytes": 94514,
-   "percent_of_remaining_first_party": 18.97,
+   "percent_of_remaining_first_party": 18.99,
    "by_class": {
     "1 member": {
      "functions": 13,
@@ -70,7 +70,7 @@
    "label": "Frame / alignment classes",
    "functions": 151,
    "bytes": 53263,
-   "percent_of_remaining_first_party": 10.69,
+   "percent_of_remaining_first_party": 10.7,
    "by_class": {
     "single function": {
      "functions": 46,
@@ -85,9 +85,9 @@
   {
    "key": "interlinked",
    "label": "Interlinked code",
-   "functions": 681,
-   "bytes": 244177,
-   "percent_of_remaining_first_party": 49.0,
+   "functions": 679,
+   "bytes": 243547,
+   "percent_of_remaining_first_party": 48.94,
    "by_class": {},
    "subsections": [
     {
@@ -95,7 +95,7 @@
      "area": "HUD & targeting",
      "functions": 68,
      "bytes": 33233,
-     "percent_of_remaining_first_party": 6.67,
+     "percent_of_remaining_first_party": 6.68,
      "verified_since_census_bytes": 2037,
      "percent_done_since_census": 5.8,
      "hubs_waited_on": 39
@@ -105,7 +105,7 @@
      "area": "In-game editors",
      "functions": 68,
      "bytes": 27026,
-     "percent_of_remaining_first_party": 5.42,
+     "percent_of_remaining_first_party": 5.43,
      "verified_since_census_bytes": 2289,
      "percent_done_since_census": 7.8,
      "hubs_waited_on": 58
@@ -115,7 +115,7 @@
      "area": "3D rendering & camera",
      "functions": 76,
      "bytes": 22470,
-     "percent_of_remaining_first_party": 4.51,
+     "percent_of_remaining_first_party": 4.52,
      "verified_since_census_bytes": 1979,
      "percent_done_since_census": 8.1,
      "hubs_waited_on": 36
@@ -125,7 +125,7 @@
      "area": "Game screens & states",
      "functions": 56,
      "bytes": 21351,
-     "percent_of_remaining_first_party": 4.28,
+     "percent_of_remaining_first_party": 4.29,
      "verified_since_census_bytes": 867,
      "percent_done_since_census": 3.9,
      "hubs_waited_on": 46
@@ -145,7 +145,7 @@
      "area": "Social, chat & lobby",
      "functions": 23,
      "bytes": 20040,
-     "percent_of_remaining_first_party": 4.02,
+     "percent_of_remaining_first_party": 4.03,
      "verified_since_census_bytes": 646,
      "percent_done_since_census": 3.1,
      "hubs_waited_on": 20
@@ -163,11 +163,11 @@
     {
      "label": "Interlinked: UI widgets & menus",
      "area": "UI widgets & menus",
-     "functions": 66,
-     "bytes": 16713,
-     "percent_of_remaining_first_party": 3.35,
-     "verified_since_census_bytes": 3853,
-     "percent_done_since_census": 18.7,
+     "functions": 65,
+     "bytes": 16171,
+     "percent_of_remaining_first_party": 3.25,
+     "verified_since_census_bytes": 4395,
+     "percent_done_since_census": 21.4,
      "hubs_waited_on": 42
     },
     {
@@ -175,7 +175,7 @@
      "area": "World, entities & game data",
      "functions": 54,
      "bytes": 14475,
-     "percent_of_remaining_first_party": 2.9,
+     "percent_of_remaining_first_party": 2.91,
      "verified_since_census_bytes": 2210,
      "percent_done_since_census": 13.2,
      "hubs_waited_on": 33
@@ -243,11 +243,11 @@
     {
      "label": "Interlinked: Graphics drivers (DirectX/GDI)",
      "area": "Graphics drivers (DirectX/GDI)",
-     "functions": 6,
-     "bytes": 2428,
-     "percent_of_remaining_first_party": 0.49,
-     "verified_since_census_bytes": 119,
-     "percent_done_since_census": 4.7,
+     "functions": 5,
+     "bytes": 2340,
+     "percent_of_remaining_first_party": 0.47,
+     "verified_since_census_bytes": 207,
+     "percent_done_since_census": 8.1,
      "hubs_waited_on": 3
     },
     {
@@ -292,7 +292,7 @@
     }
    ],
    "hubs_total_distinct": 230,
-   "subsections_bytes_sum": 244177
+   "subsections_bytes_sum": 243547
   },
   {
    "key": "policy_held",

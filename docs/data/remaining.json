@@ -1,14 +1,14 @@
 {
- "generated_utc": "2026-12-08T00:12:27+00:00",
+ "generated_utc": "2026-12-08T03:57:57+00:00",
  "schema": "wulfram-progress/1",
  "note": "Progress metrics only; the reconstruction itself is not published here.",
  "as_of_rebuild_snapshot": "current verified-bytes snapshot",
  "census_date": "2026-11-07",
  "first_party_denominator_bytes": 947693,
  "first_party_verified_bytes": 404636,
- "first_party_byte_exact_any_proof_bytes": 443647,
- "remaining_first_party_bytes": 504046,
- "classified_by_census_bytes": 442737,
+ "first_party_byte_exact_any_proof_bytes": 444068,
+ "remaining_first_party_bytes": 503625,
+ "classified_by_census_bytes": 442316,
  "overlap_or_drift_bytes": 0,
  "buckets": [
   {
@@ -16,7 +16,7 @@
    "label": "Plain singles",
    "functions": 185,
    "bytes": 104973,
-   "percent_of_remaining_first_party": 20.83,
+   "percent_of_remaining_first_party": 20.84,
    "by_class": {
     "census plain-single track": {
      "functions": 5,
@@ -39,9 +39,9 @@
   {
    "key": "closed_clusters",
    "label": "Closed clusters",
-   "functions": 221,
-   "bytes": 95175,
-   "percent_of_remaining_first_party": 18.88,
+   "functions": 220,
+   "bytes": 95014,
+   "percent_of_remaining_first_party": 18.87,
    "by_class": {
     "1 member": {
      "functions": 13,
@@ -56,8 +56,8 @@
      "bytes": 19677
     },
     "9-24 members": {
-     "functions": 53,
-     "bytes": 29174
+     "functions": 52,
+     "bytes": 29013
     },
     "25-99 members (library-entangled)": {
      "functions": 35,
@@ -70,7 +70,7 @@
    "label": "Frame / alignment classes",
    "functions": 154,
    "bytes": 53765,
-   "percent_of_remaining_first_party": 10.67,
+   "percent_of_remaining_first_party": 10.68,
    "by_class": {
     "single function": {
      "functions": 47,
@@ -85,9 +85,9 @@
   {
    "key": "interlinked",
    "label": "Interlinked code",
-   "functions": 714,
-   "bytes": 247501,
-   "percent_of_remaining_first_party": 49.1,
+   "functions": 712,
+   "bytes": 247241,
+   "percent_of_remaining_first_party": 49.09,
    "by_class": {},
    "subsections": [
     {
@@ -125,7 +125,7 @@
      "area": "Game screens & states",
      "functions": 58,
      "bytes": 21691,
-     "percent_of_remaining_first_party": 4.3,
+     "percent_of_remaining_first_party": 4.31,
      "verified_since_census_bytes": 527,
      "percent_done_since_census": 2.4,
      "hubs_waited_on": 46
@@ -145,20 +145,10 @@
      "area": "Social, chat & lobby",
      "functions": 25,
      "bytes": 20229,
-     "percent_of_remaining_first_party": 4.01,
+     "percent_of_remaining_first_party": 4.02,
      "verified_since_census_bytes": 457,
      "percent_done_since_census": 2.2,
      "hubs_waited_on": 20
-    },
-    {
-     "label": "Interlinked: UI widgets & menus",
-     "area": "UI widgets & menus",
-     "functions": 69,
-     "bytes": 17426,
-     "percent_of_remaining_first_party": 3.46,
-     "verified_since_census_bytes": 3140,
-     "percent_done_since_census": 15.3,
-     "hubs_waited_on": 42
     },
     {
      "label": "Interlinked: Map & tactical view",
@@ -171,11 +161,21 @@
      "hubs_waited_on": 34
     },
     {
+     "label": "Interlinked: UI widgets & menus",
+     "area": "UI widgets & menus",
+     "functions": 67,
+     "bytes": 17166,
+     "percent_of_remaining_first_party": 3.41,
+     "verified_since_census_bytes": 3400,
+     "percent_done_since_census": 16.5,
+     "hubs_waited_on": 42
+    },
+    {
      "label": "Interlinked: World, entities & game data",
      "area": "World, entities & game data",
      "functions": 56,
      "bytes": 14737,
-     "percent_of_remaining_first_party": 2.92,
+     "percent_of_remaining_first_party": 2.93,
      "verified_since_census_bytes": 1948,
      "percent_done_since_census": 11.7,
      "hubs_waited_on": 33
@@ -205,7 +205,7 @@
      "area": "Textures & images",
      "functions": 26,
      "bytes": 7482,
-     "percent_of_remaining_first_party": 1.48,
+     "percent_of_remaining_first_party": 1.49,
      "verified_since_census_bytes": 1177,
      "percent_done_since_census": 13.6,
      "hubs_waited_on": 14
@@ -292,7 +292,7 @@
     }
    ],
    "hubs_total_distinct": 231,
-   "subsections_bytes_sum": 247501
+   "subsections_bytes_sum": 247241
   },
   {
    "key": "policy_held",

@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-08T19:59:16+00:00",
+ "generated_utc": "2026-12-08T23:32:13+00:00",
  "schema": "wulfram-progress/1",
  "note": "Progress metrics only; the reconstruction itself is not published here.",
  "snapshot": {
@@ -370,19 +370,19 @@
     "classes": 15
    },
    "whole_link_exact": {
-    "functions": 2643,
-    "bytes": 376076,
-    "percent_bytes": 38.124,
-    "percent_functions": 60.178
+    "functions": 2652,
+    "bytes": 377359,
+    "percent_bytes": 38.254,
+    "percent_functions": 60.383
    },
    "wle_class": {
     "functions": 142,
     "bytes": 20844
    },
    "with_reloc_identity": {
-    "functions": 2675,
-    "bytes": 382738,
-    "percent_bytes": 38.799
+    "functions": 2684,
+    "bytes": 384021,
+    "percent_bytes": 38.929
    },
    "coverage": {
     "linked_functions": 4366,
@@ -392,33 +392,33 @@
     "percent_functions": 90.014
    },
    "fuzzy": {
-    "A": 0.6842,
-    "B": 0.7177
+    "A": 0.6864,
+    "B": 0.7201
    },
    "as_of": "2026-12-05"
   },
   "lead": {
-   "date": "2026-12-08T13:58:22-06:00",
-   "functions": 2870,
-   "bytes": 450030,
-   "percent": 45.621,
+   "date": "2026-12-08T17:31:49-06:00",
+   "functions": 2879,
+   "bytes": 451313,
+   "percent": 45.751,
    "denominator_functions": 4392,
    "denominator_bytes": 986454,
    "verified_functions": 2559,
    "verified_bytes": 404636,
    "verified_percent": 41.019,
-   "whole_program_only_functions": 311,
-   "whole_program_only_bytes": 45394,
+   "whole_program_only_functions": 320,
+   "whole_program_only_bytes": 46677,
    "bytes_by_subsystem": {
-    "Game/Simulation": 80254,
+    "Game/Simulation": 80359,
     "System/Graphics": 77061,
-    "Game/View": 71449,
+    "Game/View": 71627,
     "System/Core": 41263,
-    "Game/Session": 31044,
+    "Game/Session": 31820,
     "System/Network": 23241,
     "System/UI": 23014,
     "AppInit/AppCore": 17157,
-    "Tools/InGameEditors": 15996,
+    "Tools/InGameEditors": 16076,
     "System/Platform": 13418,
     "Tools/Debug": 12128,
     "System/Input": 8448,
@@ -426,7 +426,7 @@
     "Game/Data": 7504,
     "Services": 5737,
     "Tools": 3749,
-    "Game": 3545,
+    "Game": 3689,
     "System": 2589,
     "GUESS3": 1623,
     "Game/Common": 1217,
@@ -461,9 +461,9 @@
      "verified_bytes": 18435,
      "functions": 260,
      "verified_functions": 128,
-     "percent": 36.101,
-     "byte_exact_bytes": 21099,
-     "byte_exact_functions": 151,
+     "percent": 36.26,
+     "byte_exact_bytes": 21192,
+     "byte_exact_functions": 152,
      "verified_percent": 31.543
     },
     "tools.editors": {
@@ -471,9 +471,9 @@
      "verified_bytes": 14697,
      "functions": 250,
      "verified_functions": 99,
-     "percent": 30.598,
-     "byte_exact_bytes": 17743,
-     "byte_exact_functions": 127,
+     "percent": 30.736,
+     "byte_exact_bytes": 17823,
+     "byte_exact_functions": 128,
      "verified_percent": 25.345
     },
     "core.debug": {
@@ -521,9 +521,9 @@
      "verified_bytes": 21015,
      "functions": 174,
      "verified_functions": 121,
-     "percent": 54.383,
-     "byte_exact_bytes": 21104,
-     "byte_exact_functions": 122,
+     "percent": 54.654,
+     "byte_exact_bytes": 21209,
+     "byte_exact_functions": 123,
      "verified_percent": 54.154
     },
     "view.tactical": {
@@ -531,9 +531,9 @@
      "verified_bytes": 5520,
      "functions": 140,
      "verified_functions": 43,
-     "percent": 34.214,
-     "byte_exact_bytes": 13150,
-     "byte_exact_functions": 70,
+     "percent": 34.436,
+     "byte_exact_bytes": 13235,
+     "byte_exact_functions": 71,
      "verified_percent": 14.362
     },
     "sim.collision": {
@@ -611,9 +611,9 @@
      "verified_bytes": 8595,
      "functions": 93,
      "verified_functions": 56,
-     "percent": 45.051,
-     "byte_exact_bytes": 9153,
-     "byte_exact_functions": 60,
+     "percent": 48.87,
+     "byte_exact_bytes": 9929,
+     "byte_exact_functions": 64,
      "verified_percent": 42.304
     },
     "core.io": {
@@ -721,9 +721,9 @@
      "verified_bytes": 1636,
      "functions": 44,
      "verified_functions": 10,
-     "percent": 31.662,
-     "byte_exact_bytes": 2501,
-     "byte_exact_functions": 16,
+     "percent": 33.485,
+     "byte_exact_bytes": 2645,
+     "byte_exact_functions": 17,
      "verified_percent": 20.711
     },
     "platform.window": {

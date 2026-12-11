@@ -1,10 +1,10 @@
 {
- "generated_utc": "2026-12-09T07:21:20+00:00",
+ "generated_utc": "2026-12-11T13:15:45+00:00",
  "schema": "wulfram-progress/1",
  "note": "Progress metrics only; the reconstruction itself is not published here.",
  "snapshot": {
-  "date": "2026-12-08T13:57:34-06:00",
-  "subject": "Correct four published declarations the image disproves (ruling DECIDED-2026-12-08 item 2)",
+  "date": "2026-12-11T06:53:22-06:00",
+  "subject": "Hold back two batch-2 declaration corrections (ruling DECIDED-2026-12-11 item 6)",
   "verified_functions": 2559,
   "verified_bytes": 404636,
   "denominator_functions": 4392,
@@ -386,19 +386,19 @@
    },
    "coverage": {
     "linked_functions": 4366,
-    "real_source": 3930,
-    "unpublished_drafts": 1324,
-    "stubs": 436,
-    "percent_functions": 90.014
+    "real_source": 3933,
+    "unpublished_drafts": 1327,
+    "stubs": 433,
+    "percent_functions": 90.082
    },
    "fuzzy": {
-    "A": 0.6985,
-    "B": 0.7322
+    "A": 0.6988,
+    "B": 0.7323
    },
    "as_of": "2026-12-05"
   },
   "lead": {
-   "date": "2026-12-09T01:20:42-06:00",
+   "date": "2026-12-11T07:15:09-06:00",
    "functions": 2913,
    "bytes": 458114,
    "percent": 46.44,

@@ -2,6 +2,8 @@
 
 One line per commit that changed the verified-bytes measurement, newest first. Subjects are sanitised (function names and addresses removed).
 
+- 2026-12-11 - 41.019% (+0.000 pt), 2559 fns - Hold back two batch-2 declaration corrections (ruling DECIDED-2026-12-11 item 6)
+- 2026-12-10 - 41.019% (+0.000 pt), 2559 fns - Correct 13 more published declarations the image disproves (ruling DECIDED-2026-12-10 item 3)
 - 2026-12-08 - 41.019% (+0.000 pt), 2559 fns - Correct four published declarations the image disproves (ruling DECIDED-2026-12-08 item 2)
 - 2026-11-24 - 41.019% (+0.000 pt), 2559 fns - Preservation lane 1: byte-exact checkout, current metric, portable paths
 - 2026-11-07 - 41.019% (+0.004 pt), 2559 fns - Promote rw49: plain single [fn] (+1 fn / +39 B)

@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-11T13:15:45+00:00",
+ "generated_utc": "2026-12-11T15:42:14+00:00",
  "schema": "wulfram-progress/1",
  "note": "Progress metrics only; the reconstruction itself is not published here.",
  "snapshot": {
@@ -386,19 +386,19 @@
    },
    "coverage": {
     "linked_functions": 4366,
-    "real_source": 3933,
-    "unpublished_drafts": 1327,
-    "stubs": 433,
-    "percent_functions": 90.082
+    "real_source": 3937,
+    "unpublished_drafts": 1331,
+    "stubs": 429,
+    "percent_functions": 90.174
    },
    "fuzzy": {
     "A": 0.6988,
-    "B": 0.7323
+    "B": 0.7324
    },
    "as_of": "2026-12-05"
   },
   "lead": {
-   "date": "2026-12-11T07:15:09-06:00",
+   "date": "2026-12-11T09:41:50-06:00",
    "functions": 2913,
    "bytes": 458114,
    "percent": 46.44,

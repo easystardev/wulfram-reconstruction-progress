@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-11T15:42:14+00:00",
+ "generated_utc": "2026-12-11T17:18:22+00:00",
  "schema": "wulfram-progress/1",
  "note": "Progress metrics only; the reconstruction itself is not published here.",
  "snapshot": {
@@ -392,13 +392,13 @@
     "percent_functions": 90.174
    },
    "fuzzy": {
-    "A": 0.6988,
-    "B": 0.7324
+    "A": 0.6997,
+    "B": 0.7331
    },
    "as_of": "2026-12-05"
   },
   "lead": {
-   "date": "2026-12-11T09:41:50-06:00",
+   "date": "2026-12-11T11:18:05-06:00",
    "functions": 2913,
    "bytes": 458114,
    "percent": 46.44,

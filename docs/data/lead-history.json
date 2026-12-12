@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-12T02:28:58+00:00",
+ "generated_utc": "2026-12-12T17:43:58+00:00",
  "schema": "wulfram-progress/1",
  "note": "Progress metrics only; the reconstruction itself is not published here.",
  "definition": "Lead line 'byte-exact (any accepted proof)': the union of the verified functions and the functions exact in both builds of the whole-program link (stand-in-dependent functions excluded), each function counted once, over the first-party target bytes. Nothing is added to campaign verified bytes. One point per verified-bytes commit before the series starts (the line then coincides with campaign verified bytes), then one per whole-program build and per verified-bytes commit.",
@@ -12093,7 +12093,7 @@
    }
   },
   {
-   "date": "2026-12-11T20:28:57-06:00",
+   "date": "2026-12-11T22:12:21-06:00",
    "functions": 2913,
    "bytes": 458114,
    "percent": 46.44,

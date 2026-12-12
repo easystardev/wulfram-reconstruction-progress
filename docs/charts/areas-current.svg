@@ -105,8 +105,8 @@ z
    </g>
    <g id="patch_12">
     <path d="M 93.022188 497.166264 
-L 220.880849 497.166264 
-L 220.880849 486.814596 
+L 222.519877 497.166264 
+L 222.519877 486.814596 
 L 93.022188 486.814596 
 z
 " clip-path="url(#pf37811f1bf)" style="fill: #2a78d6"/>
@@ -145,8 +145,8 @@ z
    </g>
    <g id="patch_17">
     <path d="M 93.022188 413.685073 
-L 246.314672 413.685073 
-L 246.314672 403.333406 
+L 247.939259 413.685073 
+L 247.939259 403.333406 
 L 93.022188 403.333406 
 z
 " clip-path="url(#pf37811f1bf)" style="fill: #2a78d6"/>
@@ -161,24 +161,24 @@ z
    </g>
    <g id="patch_19">
     <path d="M 93.022188 380.292597 
-L 259.61824 380.292597 
-L 259.61824 369.94093 
+L 263.51725 380.292597 
+L 263.51725 369.94093 
 L 93.022188 369.94093 
 z
 " clip-path="url(#pf37811f1bf)" style="fill: #2a78d6"/>
    </g>
    <g id="patch_20">
     <path d="M 93.022188 363.596359 
-L 262.264512 363.596359 
-L 262.264512 353.244691 
+L 264.387307 363.596359 
+L 264.387307 353.244691 
 L 93.022188 353.244691 
 z
 " clip-path="url(#pf37811f1bf)" style="fill: #2a78d6"/>
    </g>
    <g id="patch_21">
     <path d="M 93.022188 346.900121 
-L 264.387307 346.900121 
-L 264.387307 336.548453 
+L 267.625652 346.900121 
+L 267.625652 336.548453 
 L 93.022188 336.548453 
 z
 " clip-path="url(#pf37811f1bf)" style="fill: #2a78d6"/>
@@ -249,8 +249,8 @@ z
    </g>
    <g id="patch_30">
     <path d="M 93.022188 196.633978 
-L 355.295624 196.633978 
-L 355.295624 186.282311 
+L 357.396757 196.633978 
+L 357.396757 186.282311 
 L 93.022188 186.282311 
 z
 " clip-path="url(#pf37811f1bf)" style="fill: #2a78d6"/>
@@ -607,7 +607,7 @@ L -3.5 0
       </g>
      </g>
      <g id="text_25">
-      <text style="font-size: 10.5px; font-family: 'Segoe UI', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: #898781" x="86.022188" y="379.003404" transform="rotate(-0 86.022188 379.003404)">sim.collision</text>
+      <text style="font-size: 10.5px; font-family: 'Segoe UI', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: #898781" x="86.022188" y="379.003404" transform="rotate(-0 86.022188 379.003404)">core.debug</text>
      </g>
     </g>
     <g id="ytick_18">
@@ -617,7 +617,7 @@ L -3.5 0
       </g>
      </g>
      <g id="text_26">
-      <text style="font-size: 10.5px; font-family: 'Segoe UI', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: #898781" x="86.022188" y="362.307166" transform="rotate(-0 86.022188 362.307166)">core.debug</text>
+      <text style="font-size: 10.5px; font-family: 'Segoe UI', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: #898781" x="86.022188" y="362.307166" transform="rotate(-0 86.022188 362.307166)">sim.world</text>
      </g>
     </g>
     <g id="ytick_19">
@@ -627,7 +627,7 @@ L -3.5 0
       </g>
      </g>
      <g id="text_27">
-      <text style="font-size: 10.5px; font-family: 'Segoe UI', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: #898781" x="86.022188" y="345.610928" transform="rotate(-0 86.022188 345.610928)">sim.world</text>
+      <text style="font-size: 10.5px; font-family: 'Segoe UI', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: #898781" x="86.022188" y="345.610928" transform="rotate(-0 86.022188 345.610928)">sim.collision</text>
      </g>
     </g>
     <g id="ytick_20">
@@ -839,7 +839,7 @@ L 567.322188 677.168406
     <text style="font-size: 8.5px; font-family: 'Segoe UI', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #52514e" x="220.371811" y="510.983743" transform="rotate(-0 220.371811 510.983743)">34.7%  of 38 KiB</text>
    </g>
    <g id="text_54">
-    <text style="font-size: 8.5px; font-family: 'Segoe UI', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #52514e" x="223.046966" y="494.287505" transform="rotate(-0 223.046966 494.287505)">35.4%  of 55 KiB</text>
+    <text style="font-size: 8.5px; font-family: 'Segoe UI', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #52514e" x="224.685994" y="494.287505" transform="rotate(-0 224.685994 494.287505)">35.9%  of 55 KiB</text>
    </g>
    <g id="text_55">
     <text style="font-size: 8.5px; font-family: 'Segoe UI', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #52514e" x="228.6897" y="477.591267" transform="rotate(-0 228.6897 477.591267)">37.0%  of 57 KiB</text>
@@ -854,19 +854,19 @@ L 567.322188 677.168406
     <text style="font-size: 8.5px; font-family: 'Segoe UI', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #52514e" x="234.98227" y="427.502553" transform="rotate(-0 234.98227 427.502553)">38.7%  of 11 KiB</text>
    </g>
    <g id="text_59">
-    <text style="font-size: 8.5px; font-family: 'Segoe UI', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #52514e" x="248.480788" y="410.806315" transform="rotate(-0 248.480788 410.806315)">42.5%  of 54 KiB</text>
+    <text style="font-size: 8.5px; font-family: 'Segoe UI', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #52514e" x="250.105376" y="410.806315" transform="rotate(-0 250.105376 410.806315)">42.9%  of 54 KiB</text>
    </g>
    <g id="text_60">
     <text style="font-size: 8.5px; font-family: 'Segoe UI', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #52514e" x="261.722983" y="394.110077" transform="rotate(-0 261.722983 394.110077)">46.1%  of 23 KiB</text>
    </g>
    <g id="text_61">
-    <text style="font-size: 8.5px; font-family: 'Segoe UI', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #52514e" x="261.784356" y="377.413839" transform="rotate(-0 261.784356 377.413839)">46.1%  of 38 KiB</text>
+    <text style="font-size: 8.5px; font-family: 'Segoe UI', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #52514e" x="265.683367" y="377.413839" transform="rotate(-0 265.683367 377.413839)">47.2%  of 56 KiB</text>
    </g>
    <g id="text_62">
-    <text style="font-size: 8.5px; font-family: 'Segoe UI', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #52514e" x="264.430629" y="360.7176" transform="rotate(-0 264.430629 360.7176)">46.9%  of 56 KiB</text>
+    <text style="font-size: 8.5px; font-family: 'Segoe UI', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #52514e" x="266.553424" y="360.7176" transform="rotate(-0 266.553424 360.7176)">47.5%  of 55 KiB</text>
    </g>
    <g id="text_63">
-    <text style="font-size: 8.5px; font-family: 'Segoe UI', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #52514e" x="266.553424" y="344.021362" transform="rotate(-0 266.553424 344.021362)">47.5%  of 55 KiB</text>
+    <text style="font-size: 8.5px; font-family: 'Segoe UI', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #52514e" x="269.791769" y="344.021362" transform="rotate(-0 269.791769 344.021362)">48.4%  of 38 KiB</text>
    </g>
    <g id="text_64">
     <text style="font-size: 8.5px; font-family: 'Segoe UI', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #52514e" x="271.708782" y="327.325124" transform="rotate(-0 271.708782 327.325124)">48.9%  of 20 KiB</text>
@@ -893,7 +893,7 @@ L 567.322188 677.168406
     <text style="font-size: 8.5px; font-family: 'Segoe UI', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #52514e" x="351.826227" y="210.451458" transform="rotate(-0 351.826227 210.451458)">71.1%  of 13 KiB</text>
    </g>
    <g id="text_72">
-    <text style="font-size: 8.5px; font-family: 'Segoe UI', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #52514e" x="357.461741" y="193.75522" transform="rotate(-0 357.461741 193.75522)">72.6%  of 18 KiB</text>
+    <text style="font-size: 8.5px; font-family: 'Segoe UI', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #52514e" x="359.562874" y="193.75522" transform="rotate(-0 359.562874 193.75522)">73.2%  of 18 KiB</text>
    </g>
    <g id="text_73">
     <text style="font-size: 8.5px; font-family: 'Segoe UI', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #52514e" x="368.765261" y="177.058982" transform="rotate(-0 368.765261 177.058982)">75.8%  of 12 KiB</text>

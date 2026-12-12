@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-12T19:48:34+00:00",
+ "generated_utc": "2026-12-12T20:51:59+00:00",
  "schema": "wulfram-progress/1",
  "note": "Progress metrics only; the reconstruction itself is not published here.",
  "snapshot": {
@@ -370,57 +370,57 @@
     "classes": 15
    },
    "whole_link_exact": {
-    "functions": 2709,
-    "bytes": 387812,
-    "percent_bytes": 39.314,
-    "percent_functions": 61.68
+    "functions": 2720,
+    "bytes": 389473,
+    "percent_bytes": 39.482,
+    "percent_functions": 61.931
    },
    "wle_class": {
     "functions": 142,
     "bytes": 20844
    },
    "with_reloc_identity": {
-    "functions": 2740,
-    "bytes": 394362,
-    "percent_bytes": 39.978
+    "functions": 2751,
+    "bytes": 396023,
+    "percent_bytes": 40.146
    },
    "coverage": {
     "linked_functions": 4366,
-    "real_source": 3953,
-    "unpublished_drafts": 1347,
-    "stubs": 413,
-    "percent_functions": 90.541
+    "real_source": 3961,
+    "unpublished_drafts": 1355,
+    "stubs": 405,
+    "percent_functions": 90.724
    },
    "fuzzy": {
-    "A": 0.7018,
-    "B": 0.7338
+    "A": 0.7048,
+    "B": 0.7343
    },
    "as_of": "2026-12-05"
   },
   "lead": {
-   "date": "2026-12-12T13:47:32-06:00",
-   "functions": 2935,
-   "bytes": 461642,
-   "percent": 46.798,
+   "date": "2026-12-12T14:50:16-06:00",
+   "functions": 2946,
+   "bytes": 463303,
+   "percent": 46.967,
    "denominator_functions": 4392,
    "denominator_bytes": 986454,
    "verified_functions": 2559,
    "verified_bytes": 404636,
    "verified_percent": 41.019,
-   "whole_program_only_functions": 376,
-   "whole_program_only_bytes": 57006,
+   "whole_program_only_functions": 387,
+   "whole_program_only_bytes": 58667,
    "bytes_by_subsystem": {
-    "Game/Simulation": 81757,
-    "System/Graphics": 78117,
-    "Game/View": 74486,
+    "Game/Simulation": 82609,
+    "System/Graphics": 78298,
+    "Game/View": 74559,
     "System/Core": 41439,
     "Game/Session": 33985,
-    "System/UI": 23689,
-    "System/Network": 23241,
+    "System/UI": 23940,
+    "System/Network": 23347,
     "Tools/InGameEditors": 17267,
     "AppInit/AppCore": 17157,
     "System/Platform": 13504,
-    "Tools/Debug": 12497,
+    "Tools/Debug": 12695,
     "System/Input": 8448,
     "System/Audio": 8106,
     "Game/Data": 7504,
@@ -481,9 +481,9 @@
      "verified_bytes": 24090,
      "functions": 202,
      "verified_functions": 132,
-     "percent": 46.879,
-     "byte_exact_bytes": 26778,
-     "byte_exact_functions": 148,
+     "percent": 47.226,
+     "byte_exact_bytes": 26976,
+     "byte_exact_functions": 149,
      "verified_percent": 42.174
     },
     "sim.world": {
@@ -501,9 +501,9 @@
      "verified_bytes": 15099,
      "functions": 208,
      "verified_functions": 79,
-     "percent": 35.416,
-     "byte_exact_bytes": 19802,
-     "byte_exact_functions": 109,
+     "percent": 35.87,
+     "byte_exact_bytes": 20056,
+     "byte_exact_functions": 112,
      "verified_percent": 27.004
     },
     "ui.widgets": {
@@ -511,9 +511,9 @@
      "verified_bytes": 16299,
      "functions": 329,
      "verified_functions": 145,
-     "percent": 42.461,
-     "byte_exact_bytes": 23689,
-     "byte_exact_functions": 198,
+     "percent": 42.911,
+     "byte_exact_bytes": 23940,
+     "byte_exact_functions": 201,
      "verified_percent": 29.215
     },
     "sim.physics": {
@@ -541,9 +541,9 @@
      "verified_bytes": 17103,
      "functions": 122,
      "verified_functions": 71,
-     "percent": 46.146,
-     "byte_exact_bytes": 17725,
-     "byte_exact_functions": 74,
+     "percent": 48.364,
+     "byte_exact_bytes": 18577,
+     "byte_exact_functions": 77,
      "verified_percent": 44.526
     },
     "social": {
@@ -641,9 +641,9 @@
      "verified_bytes": 12703,
      "functions": 152,
      "verified_functions": 129,
-     "percent": 72.648,
-     "byte_exact_bytes": 13227,
-     "byte_exact_functions": 130,
+     "percent": 73.23,
+     "byte_exact_bytes": 13333,
+     "byte_exact_functions": 131,
      "verified_percent": 69.77
     },
     "math.kernel": {

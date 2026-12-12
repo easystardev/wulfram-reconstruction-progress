@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-12T22:46:51+00:00",
+ "generated_utc": "2026-12-12T23:25:53+00:00",
  "schema": "wulfram-progress/1",
  "note": "Progress metrics only; the reconstruction itself is not published here.",
  "snapshot": {
@@ -370,57 +370,57 @@
     "classes": 15
    },
    "whole_link_exact": {
-    "functions": 2731,
-    "bytes": 392143,
-    "percent_bytes": 39.753,
-    "percent_functions": 62.181
+    "functions": 2741,
+    "bytes": 393490,
+    "percent_bytes": 39.889,
+    "percent_functions": 62.409
    },
    "wle_class": {
     "functions": 142,
     "bytes": 20844
    },
    "with_reloc_identity": {
-    "functions": 2762,
-    "bytes": 398693,
-    "percent_bytes": 40.417
+    "functions": 2772,
+    "bytes": 400040,
+    "percent_bytes": 40.553
    },
    "coverage": {
     "linked_functions": 4366,
-    "real_source": 3975,
-    "unpublished_drafts": 1369,
-    "stubs": 391,
-    "percent_functions": 91.044
+    "real_source": 3980,
+    "unpublished_drafts": 1374,
+    "stubs": 386,
+    "percent_functions": 91.159
    },
    "fuzzy": {
-    "A": 0.7086,
-    "B": 0.7353
+    "A": 0.7109,
+    "B": 0.7364
    },
    "as_of": "2026-12-05"
   },
   "lead": {
-   "date": "2026-12-12T16:46:08-06:00",
-   "functions": 2956,
-   "bytes": 465384,
-   "percent": 47.177,
+   "date": "2026-12-12T17:24:52-06:00",
+   "functions": 2966,
+   "bytes": 466731,
+   "percent": 47.314,
    "denominator_functions": 4392,
    "denominator_bytes": 986454,
    "verified_functions": 2559,
    "verified_bytes": 404636,
    "verified_percent": 41.019,
-   "whole_program_only_functions": 397,
-   "whole_program_only_bytes": 60748,
+   "whole_program_only_functions": 407,
+   "whole_program_only_bytes": 62095,
    "bytes_by_subsystem": {
     "Game/Simulation": 83540,
     "System/Graphics": 78298,
-    "Game/View": 75072,
+    "Game/View": 75471,
     "System/Core": 41682,
-    "Game/Session": 33985,
-    "System/UI": 24256,
+    "Game/Session": 34189,
+    "System/UI": 24555,
     "System/Network": 23425,
     "Tools/InGameEditors": 17267,
-    "AppInit/AppCore": 17157,
+    "AppInit/AppCore": 17242,
     "System/Platform": 13504,
-    "Tools/Debug": 12695,
+    "Tools/Debug": 13055,
     "System/Input": 8448,
     "System/Audio": 8106,
     "Game/Data": 7504,
@@ -461,9 +461,9 @@
      "verified_bytes": 18435,
      "functions": 260,
      "verified_functions": 128,
-     "percent": 36.979,
-     "byte_exact_bytes": 21612,
-     "byte_exact_functions": 156,
+     "percent": 37.333,
+     "byte_exact_bytes": 21819,
+     "byte_exact_functions": 158,
      "verified_percent": 31.543
     },
     "tools.editors": {
@@ -481,9 +481,9 @@
      "verified_bytes": 24090,
      "functions": 202,
      "verified_functions": 132,
-     "percent": 47.226,
-     "byte_exact_bytes": 26976,
-     "byte_exact_functions": 149,
+     "percent": 47.856,
+     "byte_exact_bytes": 27336,
+     "byte_exact_functions": 151,
      "verified_percent": 42.174
     },
     "sim.world": {
@@ -511,9 +511,9 @@
      "verified_bytes": 16299,
      "functions": 329,
      "verified_functions": 145,
-     "percent": 43.477,
-     "byte_exact_bytes": 24256,
-     "byte_exact_functions": 202,
+     "percent": 44.013,
+     "byte_exact_bytes": 24555,
+     "byte_exact_functions": 204,
      "verified_percent": 29.215
     },
     "sim.physics": {
@@ -531,9 +531,9 @@
      "verified_bytes": 5520,
      "functions": 140,
      "verified_functions": 43,
-     "percent": 35.141,
-     "byte_exact_bytes": 13506,
-     "byte_exact_functions": 73,
+     "percent": 35.64,
+     "byte_exact_bytes": 13698,
+     "byte_exact_functions": 74,
      "verified_percent": 14.362
     },
     "sim.collision": {
@@ -551,9 +551,9 @@
      "verified_bytes": 8581,
      "functions": 125,
      "verified_functions": 77,
-     "percent": 29.272,
-     "byte_exact_bytes": 10396,
-     "byte_exact_functions": 85,
+     "percent": 29.847,
+     "byte_exact_bytes": 10600,
+     "byte_exact_functions": 87,
      "verified_percent": 24.162
     },
     "view.fx": {
@@ -591,9 +591,9 @@
      "verified_bytes": 16815,
      "functions": 83,
      "verified_functions": 60,
-     "percent": 64.943,
-     "byte_exact_bytes": 17897,
-     "byte_exact_functions": 64,
+     "percent": 65.251,
+     "byte_exact_bytes": 17982,
+     "byte_exact_functions": 65,
      "verified_percent": 61.017
     },
     "gfx.texture": {

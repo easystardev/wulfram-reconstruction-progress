@@ -29,7 +29,7 @@ The raw numbers are in [`data/`](data), and every change to the measurement is l
 
 The lead line, byte-exact under any accepted proof, is the union of the verified functions and the functions exact in the whole-program build. It is tracked from 2026-11-15, the first whole-program build still on record; before that date it coincides with campaign verified bytes. A function that stops being exact in a later whole-program build leaves it again. Nothing is added to campaign verified bytes, which are from the verified snapshot of 2026-12-11.
 The campaign figure started at 0.27% on 2026-09-11, when this measurement was adopted.
-Whole-program figures are as of 2026-12-05.
+Whole-program figures are as of 2026-12-12.
 <!-- HEADLINE:END -->
 
 ![Burn-up of verified first-party bytes toward the full target](charts/burnup.svg)

@@ -1,14 +1,14 @@
 {
- "generated_utc": "2026-12-13T03:30:01+00:00",
+ "generated_utc": "2026-12-13T04:20:14+00:00",
  "schema": "wulfram-progress/1",
  "note": "Progress metrics only; the reconstruction itself is not published here.",
  "as_of_rebuild_snapshot": "current verified-bytes snapshot",
  "census_date": "2026-11-07",
  "first_party_denominator_bytes": 947693,
  "first_party_verified_bytes": 404636,
- "first_party_byte_exact_any_proof_bytes": 467364,
- "remaining_first_party_bytes": 480329,
- "classified_by_census_bytes": 423844,
+ "first_party_byte_exact_any_proof_bytes": 467908,
+ "remaining_first_party_bytes": 479785,
+ "classified_by_census_bytes": 423300,
  "overlap_or_drift_bytes": 0,
  "buckets": [
   {
@@ -16,7 +16,7 @@
    "label": "Plain singles",
    "functions": 170,
    "bytes": 97752,
-   "percent_of_remaining_first_party": 20.35,
+   "percent_of_remaining_first_party": 20.37,
    "by_class": {
     "census plain-single track": {
      "functions": 5,
@@ -41,7 +41,7 @@
    "label": "Closed clusters",
    "functions": 206,
    "bytes": 92750,
-   "percent_of_remaining_first_party": 19.31,
+   "percent_of_remaining_first_party": 19.33,
    "by_class": {
     "1 member": {
      "functions": 13,
@@ -70,7 +70,7 @@
    "label": "Frame / alignment classes",
    "functions": 147,
    "bytes": 52416,
-   "percent_of_remaining_first_party": 10.91,
+   "percent_of_remaining_first_party": 10.92,
    "by_class": {
     "single function": {
      "functions": 45,
@@ -85,19 +85,19 @@
   {
    "key": "interlinked",
    "label": "Interlinked code",
-   "functions": 633,
-   "bytes": 235288,
-   "percent_of_remaining_first_party": 48.98,
+   "functions": 630,
+   "bytes": 234744,
+   "percent_of_remaining_first_party": 48.93,
    "by_class": {},
    "subsections": [
     {
      "label": "Interlinked: HUD & targeting",
      "area": "HUD & targeting",
-     "functions": 63,
-     "bytes": 32353,
-     "percent_of_remaining_first_party": 6.74,
-     "verified_since_census_bytes": 2917,
-     "percent_done_since_census": 8.3,
+     "functions": 62,
+     "bytes": 32044,
+     "percent_of_remaining_first_party": 6.68,
+     "verified_since_census_bytes": 3226,
+     "percent_done_since_census": 9.1,
      "hubs_waited_on": 38
     },
     {
@@ -115,7 +115,7 @@
      "area": "Game screens & states",
      "functions": 54,
      "bytes": 20861,
-     "percent_of_remaining_first_party": 4.34,
+     "percent_of_remaining_first_party": 4.35,
      "verified_since_census_bytes": 1357,
      "percent_done_since_census": 6.1,
      "hubs_waited_on": 45
@@ -135,7 +135,7 @@
      "area": "Visual effects",
      "functions": 59,
      "bytes": 20235,
-     "percent_of_remaining_first_party": 4.21,
+     "percent_of_remaining_first_party": 4.22,
      "verified_since_census_bytes": 1888,
      "percent_done_since_census": 8.5,
      "hubs_waited_on": 35
@@ -153,11 +153,11 @@
     {
      "label": "Interlinked: Map & tactical view",
      "area": "Map & tactical view",
-     "functions": 46,
-     "bytes": 16396,
-     "percent_of_remaining_first_party": 3.41,
-     "verified_since_census_bytes": 5345,
-     "percent_done_since_census": 24.6,
+     "functions": 45,
+     "bytes": 16260,
+     "percent_of_remaining_first_party": 3.39,
+     "verified_since_census_bytes": 5481,
+     "percent_done_since_census": 25.2,
      "hubs_waited_on": 29
     },
     {
@@ -165,7 +165,7 @@
      "area": "UI widgets & menus",
      "functions": 59,
      "bytes": 15091,
-     "percent_of_remaining_first_party": 3.14,
+     "percent_of_remaining_first_party": 3.15,
      "verified_since_census_bytes": 5475,
      "percent_done_since_census": 26.6,
      "hubs_waited_on": 37
@@ -175,7 +175,7 @@
      "area": "World, entities & game data",
      "functions": 54,
      "bytes": 14475,
-     "percent_of_remaining_first_party": 3.01,
+     "percent_of_remaining_first_party": 3.02,
      "verified_since_census_bytes": 2210,
      "percent_done_since_census": 13.2,
      "hubs_waited_on": 33
@@ -263,11 +263,11 @@
     {
      "label": "Interlinked: Core runtime & platform",
      "area": "Core runtime & platform",
-     "functions": 13,
-     "bytes": 1815,
-     "percent_of_remaining_first_party": 0.38,
-     "verified_since_census_bytes": 408,
-     "percent_done_since_census": 18.4,
+     "functions": 12,
+     "bytes": 1716,
+     "percent_of_remaining_first_party": 0.36,
+     "verified_since_census_bytes": 507,
+     "percent_done_since_census": 22.8,
      "hubs_waited_on": 10
     },
     {
@@ -292,7 +292,7 @@
     }
    ],
    "hubs_total_distinct": 226,
-   "subsections_bytes_sum": 235288
+   "subsections_bytes_sum": 234744
   },
   {
    "key": "policy_held",

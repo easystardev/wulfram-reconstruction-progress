@@ -1,11 +1,11 @@
 {
- "generated_utc": "2026-12-13T19:31:03+00:00",
+ "generated_utc": "2026-12-13T23:37:14+00:00",
  "schema": "wulfram-progress/1",
  "note": "Progress metrics only; the reconstruction itself is not published here.",
  "as_of_rebuild_snapshot": "current verified-bytes snapshot",
  "census_date": "2026-11-07",
  "first_party_denominator_bytes": 947693,
- "first_party_verified_bytes": 404636,
+ "first_party_verified_bytes": 406407,
  "first_party_byte_exact_any_proof_bytes": 469556,
  "remaining_first_party_bytes": 478137,
  "classified_by_census_bytes": 421742,

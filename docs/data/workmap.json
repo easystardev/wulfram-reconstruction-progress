@@ -1,10 +1,10 @@
 {
- "generated_utc": "2026-12-13T19:31:03+00:00",
+ "generated_utc": "2026-12-13T23:37:14+00:00",
  "schema": "wulfram-progress/1",
  "note": "Progress metrics only; the reconstruction itself is not published here.",
  "map_date": "2026-11-07",
  "map_verified_bytes": 404636,
- "matches_current_snapshot": true,
+ "matches_current_snapshot": false,
  "remaining_bytes": 579313,
  "remaining_functions": 1833,
  "kinds": [

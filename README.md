@@ -21,8 +21,8 @@ The raw numbers are in [`data/`](data), and every change to the measurement is l
 | Campaign verified bytes | 41.24% | 2,573 functions, 406,832 of 986,454 first-party target bytes |
 | First-party, library rows excluded | 42.93% | 406,832 of 947,693 bytes, with the rows found to be library code moved out of the denominator |
 | **Library-exact** (separate line) | 86.1% | 260,606 of 302,789 bytes of statically linked library code; 1,200 more bytes pending |
-| Strict only (no provisional rules) | 37.12% | 2,423 functions; the other 150 counted functions (40,636 bytes) rely on a provisional evidence rule |
-| **Exact in the whole-program build** | **40.23%** | 2,763 functions (62.9% of functions), exact when the entire program is compiled and linked together; includes 142 not-yet-verified functions certified this way with full mutation controls (reported separately, never added to verified bytes) |
+| Strict proof | 37.12% | 2,423 functions (366,196 bytes). Another 150 functions (40,636 bytes) rely on provisional evidence rules. |
+| **Exact in the whole-program build** | **40.23%** | 2,763 functions (62.9% of functions) match when compiled and linked together. Earlier mutation checks covered 142 functions. Independent proofs now cover 1 of those, leaving 141 to verify. |
 | Whole-program, counting body-proven call targets | 40.89% | 2,794 functions; also counts a function whose only difference is a call or reference to a symbol of another name, when that target is itself exact at the same address (a scorer rule, reported on its own line) |
 | Functions with real source | 91.2% | 3,983 of 4,366 functions in the whole-program build (1,377 are compiling drafts, not yet matched); 383 are still placeholders |
 | First-party code still to do | 477,845 bytes | not yet byte-exact under any accepted proof, library rows excluded; broken down under "What's left" below |
@@ -32,33 +32,29 @@ The campaign figure started at 0.27% on 2026-09-11, when this measurement was ad
 Whole-program figures are as of 2026-12-13.
 <!-- HEADLINE:END -->
 
-![Burn-up of verified first-party bytes toward the full target](charts/burnup.svg)
+![Accepted first-party bytes toward the full target](charts/burnup.svg)
 
 Every byte in the byte-exact tier matches the original exactly. The few flagged categories
 are explained in [How we count, and the exceptions](#how-we-count-and-the-exceptions) below.
 
-**Change of approach (2026-11-15).** Until now, each function was matched and proved on its own. From now on, the main
-build compiles and links the *entire* program together, the way the original was built. Every remaining function gets a
-compiling draft first, and the matching comes after. The headline now separates the strict count from the count that
-also uses provisional evidence rules. It also reports what is exact in the whole-program build, and how much of the
-program has real source at all. Verified bytes are still counted exactly as before. Building the whole program has
-already found a single build detail that kept more than a hundred functions from matching.
+Since November 15 the project has also built the whole program together. This
+reveals matches that depend on how the compiler treats several functions at once.
+The dashboard now shows how many of those matches still need independent
+verification. Its verification gap chart keeps separate measurements from the same
+day. [Open the dashboard](https://easystardev.github.io/wulfram-reconstruction-progress/)
+or [download the measurement history](data/lead-history.json).
 
-![Verified progress over time, in percent](charts/progress-over-time.svg)
+![Accepted coverage, independent verification and library progress](charts/progress-over-time.svg)
 
 ## By subsystem
 
-Verified bytes over time, grouped by the top two levels of the reconstructed source tree
-(for example `Game/Simulation` or `System/Graphics`):
+Each chart below counts a function once across all accepted proofs. The first
+groups the results by subsystem. The next two show how much of each feature
+area matches, with the size of the area for context.
 
-![Verified bytes by subsystem](charts/subsystems-stacked.svg)
+![Accepted bytes by subsystem](charts/subsystems-stacked.svg)
 
-Current percent verified for each feature area (for example `net.protocol`, `sim.physics`,
-`view.hud`). Each box is sized by the area's code and shaded by the share verified:
-
-![Feature areas sized by code and shaded by percent verified](charts/areas-treemap.svg)
-
-The same figures as bars, with each area's size:
+![Feature areas sized by code and shaded by accepted share](charts/areas-treemap.svg)
 
 ![Current progress by feature area](charts/areas-current.svg)
 
@@ -72,22 +68,21 @@ The same figures as bars, with each area's size:
 
 ## How to read this
 
-**What "byte-exact" means.** A function counts when its reconstructed source, compiled
-with the same period compiler (Microsoft Visual C++ 2005) and the same flags, produces
-exactly the machine code found in the original program. Every address reference in the
-function is checked against the original, and a deliberate one-character change to the
-source is shown to break the match, so the check cannot pass by accident. A small number
-of functions (about 1% of verified bytes) are instead counted because a differential test
-runs them against the original on recorded inputs and gets the same results.
+The project compiles reconstructed code with the original period compiler
+(Microsoft Visual C++ 2005) and compares the result against the original program.
 
-**The separate metrics.**
-
-- **Campaign verified bytes** is the headline. It is the verified bytes over all
-  first-party target bytes: the game's own code, not counting the static C runtime and
-  the bundled third-party libraries.
-- **First-party excluding library rows** is the same figure after moving out of the
-  denominator the functions that turned out to be at least 90% library code. It is
-  reported next to the headline, never instead of it.
+- **Accepted coverage** leads the charts. It combines verified functions and
+  functions that match in both whole-program builds. Each function counts once.
+- **Campaign verified bytes** measures the independently verified share of the
+  fixed first-party target. A byte-level proof checks the generated code and
+  address references. Deliberate changes test whether the checks catch errors.
+  A small separate tier compares behaviour on recorded inputs.
+- **Strict and provisional** split the verified total by the evidence rules used.
+  The [exception tables](#how-we-count-and-the-exceptions) describe those rules.
+- **Verification gap** counts the whole-program matches still awaiting independent
+  proof. Verifying one moves it out of the gap without adding it to coverage twice.
+- **First-party excluding library rows** uses a narrower denominator that sets
+  aside functions found to be at least 90% library code.
 - **Library-exact** measures the statically linked libraries (the Visual C++ 2005 C
   runtime, Speex, bzip2 and libjpeg) against pinned original library objects. It has its
   own denominator and is never added to the first-party figure. "Pending" library bytes
@@ -96,8 +91,8 @@ runs them against the original on recorded inputs and gets the same results.
 - A **draft-link tier** also exists for testing. It is provisional and diagnostic and is
   **not counted** anywhere; see the exceptions section below.
 
-**How to read "what's left".** The unverified first-party bytes are grouped by what blocks
-them:
+**How to read “What's left”.** The chart groups first-party bytes still
+outside accepted coverage by the main obstacle to matching them.
 
 - **Plain singles** are functions that can each be attempted on their own. This bucket
   includes a residual of code that the dependency census did not place in any group:
@@ -120,8 +115,9 @@ them:
 - **Library-pending** bytes are reported separately under the library tier, because
   library code is not part of the first-party figure.
 
-The buckets come from the most recent dependency census, minus everything verified since
-it was taken. Between census refreshes the buckets can only shrink.
+The buckets use the most recent dependency census. The dashboard also maps
+all functions awaiting independent verification. That larger set includes the
+whole-program matches in the verification gap and the library rows.
 
 **Work waves** are batches of attempts. "Byte-exact in the wave" is what the wave matched.
 "Counted in today's total" is what has since passed review and been admitted. Recent waves

@@ -1,11 +1,13 @@
 {
- "generated_utc": "2026-12-14T06:23:40+00:00",
+ "generated_utc": "2026-12-14T22:15:30+00:00",
  "schema": "wulfram-progress/1",
  "note": "Progress metrics only; the reconstruction itself is not published here.",
  "map_date": "2026-11-07",
  "map_verified_bytes": 404636,
  "matches_current_snapshot": false,
  "remaining_bytes": 579313,
+ "remaining_bytes_headline": 581818,
+ "size_reconciliation_bytes": 2505,
  "remaining_functions": 1833,
  "kinds": [
   {
@@ -79,6 +81,7 @@
   },
   "World, entities & game data": {
    "plain": 22313,
+   "bound_small": 751,
    "frame": 7467,
    "interlinked": 18994,
    "tiny": 18
@@ -98,12 +101,14 @@
   },
   "In-game editors": {
    "plain": 7144,
+   "bound_small": 1040,
    "frame": 5470,
    "interlinked": 29336,
    "tiny": 5
   },
   "Game screens & states": {
    "plain": 6734,
+   "bound_small": 913,
    "frame": 11208,
    "interlinked": 23043,
    "tiny": 19
@@ -111,18 +116,21 @@
   "Physics & collision": {
    "plain": 21152,
    "object": 10434,
+   "bound_small": 1267,
    "frame": 5572,
    "interlinked": 516,
    "tiny": 10
   },
   "UI widgets & menus": {
    "plain": 2678,
+   "bound_small": 1481,
    "frame": 10317,
    "interlinked": 22831,
    "tiny": 33
   },
   "Social, chat & lobby": {
    "plain": 5737,
+   "bound_small": 797,
    "frame": 4609,
    "interlinked": 21845,
    "tiny": 8
@@ -130,29 +138,34 @@
   "Debug tools & console": {
    "plain": 7233,
    "object": 857,
+   "bound_small": 2240,
    "frame": 2345,
    "interlinked": 20249,
    "tiny": 9
   },
   "Map & tactical view": {
    "plain": 3965,
+   "bound_small": 1895,
    "frame": 5221,
    "interlinked": 21741
   },
   "Visual effects": {
    "plain": 2195,
+   "bound_small": 522,
    "frame": 787,
    "interlinked": 22530
   },
   "Networking": {
    "plain": 13242,
    "object": 340,
+   "bound_small": 288,
    "frame": 176,
    "interlinked": 11380,
    "tiny": 48
   },
   "Textures & images": {
    "plain": 1153,
+   "bound_small": 2096,
    "frame": 3812,
    "interlinked": 9167,
    "tiny": 5
@@ -183,6 +196,7 @@
   },
   "Audio & voice": {
    "plain": 382,
+   "bound_small": 307,
    "frame": 1258,
    "interlinked": 3488,
    "tiny": 3
@@ -200,6 +214,7 @@
   },
   "World, entities & game data": {
    "plain": 50,
+   "bound_small": 4,
    "frame": 18,
    "interlinked": 77,
    "tiny": 3
@@ -219,12 +234,14 @@
   },
   "In-game editors": {
    "plain": 34,
+   "bound_small": 3,
    "frame": 21,
    "interlinked": 92,
    "tiny": 1
   },
   "Game screens & states": {
    "plain": 38,
+   "bound_small": 9,
    "frame": 27,
    "interlinked": 68,
    "tiny": 3
@@ -232,18 +249,21 @@
   "Physics & collision": {
    "plain": 54,
    "object": 21,
+   "bound_small": 3,
    "frame": 21,
    "interlinked": 2,
    "tiny": 2
   },
   "UI widgets & menus": {
    "plain": 13,
+   "bound_small": 8,
    "frame": 47,
    "interlinked": 104,
    "tiny": 4
   },
   "Social, chat & lobby": {
    "plain": 19,
+   "bound_small": 4,
    "frame": 13,
    "interlinked": 36,
    "tiny": 1
@@ -251,29 +271,34 @@
   "Debug tools & console": {
    "plain": 17,
    "object": 2,
+   "bound_small": 1,
    "frame": 8,
    "interlinked": 41,
    "tiny": 2
   },
   "Map & tactical view": {
    "plain": 13,
+   "bound_small": 6,
    "frame": 7,
    "interlinked": 71
   },
   "Visual effects": {
    "plain": 5,
+   "bound_small": 3,
    "frame": 2,
    "interlinked": 80
   },
   "Networking": {
    "plain": 45,
    "object": 2,
+   "bound_small": 1,
    "frame": 1,
    "interlinked": 37,
    "tiny": 9
   },
   "Textures & images": {
    "plain": 4,
+   "bound_small": 7,
    "frame": 15,
    "interlinked": 33,
    "tiny": 1
@@ -304,6 +329,7 @@
   },
   "Audio & voice": {
    "plain": 4,
+   "bound_small": 3,
    "frame": 7,
    "interlinked": 18,
    "tiny": 1

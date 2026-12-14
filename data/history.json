@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-14T06:23:40+00:00",
+ "generated_utc": "2026-12-14T22:15:30+00:00",
  "schema": "wulfram-progress/1",
  "note": "Progress metrics only; the reconstruction itself is not published here.",
  "snapshots": [
@@ -71009,5 +71009,6 @@
     }
    }
   }
- ]
+ ],
+ "proof_note": "Snapshots with strict_counted_bytes cover all provisional classes once. Earlier snapshots use provisional_counted_bytes for shared context only."
 }

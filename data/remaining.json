@@ -1,14 +1,14 @@
 {
- "generated_utc": "2026-12-13T23:37:14+00:00",
+ "generated_utc": "2026-12-14T03:46:11+00:00",
  "schema": "wulfram-progress/1",
  "note": "Progress metrics only; the reconstruction itself is not published here.",
  "as_of_rebuild_snapshot": "current verified-bytes snapshot",
  "census_date": "2026-11-07",
  "first_party_denominator_bytes": 947693,
  "first_party_verified_bytes": 406407,
- "first_party_byte_exact_any_proof_bytes": 469556,
- "remaining_first_party_bytes": 478137,
- "classified_by_census_bytes": 421742,
+ "first_party_byte_exact_any_proof_bytes": 469858,
+ "remaining_first_party_bytes": 477835,
+ "classified_by_census_bytes": 421440,
  "overlap_or_drift_bytes": 0,
  "buckets": [
   {
@@ -16,7 +16,7 @@
    "label": "Plain singles",
    "functions": 169,
    "bytes": 97578,
-   "percent_of_remaining_first_party": 20.41,
+   "percent_of_remaining_first_party": 20.42,
    "by_class": {
     "census plain-single track": {
      "functions": 5,
@@ -41,7 +41,7 @@
    "label": "Closed clusters",
    "functions": 206,
    "bytes": 92750,
-   "percent_of_remaining_first_party": 19.4,
+   "percent_of_remaining_first_party": 19.41,
    "by_class": {
     "1 member": {
      "functions": 13,
@@ -70,7 +70,7 @@
    "label": "Frame / alignment classes",
    "functions": 147,
    "bytes": 52416,
-   "percent_of_remaining_first_party": 10.96,
+   "percent_of_remaining_first_party": 10.97,
    "by_class": {
     "single function": {
      "functions": 45,
@@ -85,9 +85,9 @@
   {
    "key": "interlinked",
    "label": "Interlinked code",
-   "functions": 621,
-   "bytes": 233270,
-   "percent_of_remaining_first_party": 48.79,
+   "functions": 619,
+   "bytes": 232968,
+   "percent_of_remaining_first_party": 48.75,
    "by_class": {},
    "subsections": [
     {
@@ -95,7 +95,7 @@
      "area": "HUD & targeting",
      "functions": 62,
      "bytes": 32044,
-     "percent_of_remaining_first_party": 6.7,
+     "percent_of_remaining_first_party": 6.71,
      "verified_since_census_bytes": 3226,
      "percent_done_since_census": 9.1,
      "hubs_waited_on": 38
@@ -123,22 +123,22 @@
     {
      "label": "Interlinked: 3D rendering & camera",
      "area": "3D rendering & camera",
-     "functions": 67,
-     "bytes": 20684,
-     "percent_of_remaining_first_party": 4.33,
-     "verified_since_census_bytes": 3765,
-     "percent_done_since_census": 15.4,
-     "hubs_waited_on": 33
+     "functions": 66,
+     "bytes": 20471,
+     "percent_of_remaining_first_party": 4.28,
+     "verified_since_census_bytes": 3978,
+     "percent_done_since_census": 16.3,
+     "hubs_waited_on": 32
     },
     {
      "label": "Interlinked: Visual effects",
      "area": "Visual effects",
-     "functions": 58,
-     "bytes": 20086,
-     "percent_of_remaining_first_party": 4.2,
-     "verified_since_census_bytes": 2037,
-     "percent_done_since_census": 9.2,
-     "hubs_waited_on": 35
+     "functions": 57,
+     "bytes": 19997,
+     "percent_of_remaining_first_party": 4.18,
+     "verified_since_census_bytes": 2126,
+     "percent_done_since_census": 9.6,
+     "hubs_waited_on": 34
     },
     {
      "label": "Interlinked: Social, chat & lobby",
@@ -205,7 +205,7 @@
      "area": "Textures & images",
      "functions": 24,
      "bytes": 7194,
-     "percent_of_remaining_first_party": 1.5,
+     "percent_of_remaining_first_party": 1.51,
      "verified_since_census_bytes": 1465,
      "percent_done_since_census": 16.9,
      "hubs_waited_on": 13
@@ -291,8 +291,8 @@
      "hubs_waited_on": 0
     }
    ],
-   "hubs_total_distinct": 225,
-   "subsections_bytes_sum": 233270
+   "hubs_total_distinct": 223,
+   "subsections_bytes_sum": 232968
   },
   {
    "key": "policy_held",

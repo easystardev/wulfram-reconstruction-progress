@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-14T03:46:11+00:00",
+ "generated_utc": "2026-12-14T06:23:40+00:00",
  "schema": "wulfram-progress/1",
  "note": "Progress metrics only; the reconstruction itself is not published here.",
  "note_waves": "Counts only. 'counted now' = bytes of the wave that are in the current verified total. label_date is the date in the wave's planning label; result_date is when its results were recorded.",
@@ -114,12 +114,12 @@
    "label_date": "2026-10-04",
    "result_date": "2026-10-04",
    "attempted_functions": 20,
-   "attempted_bytes": 1976,
+   "attempted_bytes": 1966,
    "attempted_functions_unsized": 0,
    "exact_functions": 13,
    "exact_bytes": 1303,
-   "counted_now_functions": 14,
-   "counted_now_bytes": 1349
+   "counted_now_functions": 15,
+   "counted_now_bytes": 1435
   },
   {
    "wave": "round 56",
@@ -374,7 +374,7 @@
    "label_date": "2026-10-10",
    "result_date": "2026-10-10",
    "attempted_functions": 122,
-   "attempted_bytes": 30982,
+   "attempted_bytes": 30972,
    "attempted_functions_unsized": 0,
    "exact_functions": 70,
    "exact_bytes": 15868,

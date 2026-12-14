@@ -1,13 +1,13 @@
 {
- "generated_utc": "2026-12-14T03:46:11+00:00",
+ "generated_utc": "2026-12-14T06:23:40+00:00",
  "schema": "wulfram-progress/1",
  "note": "Progress metrics only; the reconstruction itself is not published here.",
  "as_of_rebuild_snapshot": "current verified-bytes snapshot",
  "census_date": "2026-11-07",
  "first_party_denominator_bytes": 947693,
- "first_party_verified_bytes": 406407,
- "first_party_byte_exact_any_proof_bytes": 469858,
- "remaining_first_party_bytes": 477835,
+ "first_party_verified_bytes": 406832,
+ "first_party_byte_exact_any_proof_bytes": 469848,
+ "remaining_first_party_bytes": 477845,
  "classified_by_census_bytes": 421440,
  "overlap_or_drift_bytes": 0,
  "buckets": [
@@ -15,7 +15,7 @@
    "key": "plain_singles",
    "label": "Plain singles",
    "functions": 169,
-   "bytes": 97578,
+   "bytes": 97588,
    "percent_of_remaining_first_party": 20.42,
    "by_class": {
     "census plain-single track": {
@@ -32,7 +32,7 @@
     },
     "outside the census filters (residual)": {
      "functions": null,
-     "bytes": 56395
+     "bytes": 56405
     }
    }
   },

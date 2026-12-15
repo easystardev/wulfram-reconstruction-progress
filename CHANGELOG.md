@@ -2,6 +2,7 @@
 
 One line per commit that changed the verified-bytes measurement, newest first. Subjects are sanitised (function names and addresses removed).
 
+- 2026-12-14 - 45.959% (+2.288 pt), 2720 fns - Verify 58 more functions adding 22,565 strict bytes
 - 2026-12-14 - 43.671% (+2.429 pt), 2662 fns - Verify 89 more functions adding 20,456 strict bytes and 3,507 provisional bytes
 - 2026-12-14 - 41.242% (+0.043 pt), 2573 fns - Promote four strict proofs after full validation of W65 at W66
 - 2026-12-13 - 41.199% (+0.180 pt), 2569 fns - Stage ten independent W64 byte proofs for hybrid validation

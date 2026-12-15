@@ -1,23 +1,23 @@
 {
- "generated_utc": "2026-12-15T09:48:42+00:00",
+ "generated_utc": "2026-12-15T16:30:06+00:00",
  "schema": "wulfram-progress/1",
  "note": "Progress metrics only; the reconstruction itself is not published here.",
  "snapshot": {
-  "date": "2026-12-15T03:34:06-06:00",
-  "subject": "Verify 141 more functions adding 36,131 strict bytes",
-  "verified_functions": 2861,
-  "verified_bytes": 489491,
+  "date": "2026-12-15T10:22:05-06:00",
+  "subject": "Verify 49 more functions adding 15,899 strict bytes and 1,791 provisional bytes",
+  "verified_functions": 2910,
+  "verified_bytes": 507181,
   "denominator_functions": 4392,
   "denominator_bytes": 986454,
-  "verified_bytes_percent": 49.621,
+  "verified_bytes_percent": 51.415,
   "verified_by_proof_tier": {
-   "BYTES": 486972,
+   "BYTES": 504662,
    "T1-diffexec": 2426,
    "T1-oracle": 93
   },
   "first_party_excluding_library_rows": {
-   "percent": 51.651,
-   "numerator_bytes": 489491,
+   "percent": 53.517,
+   "numerator_bytes": 507181,
    "denominator_bytes": 947693,
    "functions": 4310
   },
@@ -27,31 +27,31 @@
    "pending_bytes": 1200,
    "denominator_bytes": 302789
   },
-  "strict_counted_bytes": 445348,
-  "provisional_counted_bytes": 44143,
+  "strict_counted_bytes": 461247,
+  "provisional_counted_bytes": 45934,
   "provisional_shared_context_bytes": 9963,
-  "bytes_tier_bytes": 486972,
-  "bytes_tier_functions": 2835,
+  "bytes_tier_bytes": 504662,
+  "bytes_tier_functions": 2884,
   "verified_bytes_by_subsystem": {
-   "Game/Simulation": 96840,
+   "Game/Simulation": 97436,
    "System/Graphics": 74936,
-   "Game/View": 70476,
-   "System/Core": 46613,
-   "Game/Session": 35915,
+   "Game/View": 72373,
+   "System/Core": 47143,
+   "Game/Session": 36608,
    "System/Network": 28471,
-   "AppInit/AppCore": 20773,
-   "System/UI": 20642,
-   "Tools/InGameEditors": 18789,
+   "System/UI": 21787,
+   "Tools/Debug": 21508,
+   "AppInit/AppCore": 21205,
+   "Tools/InGameEditors": 19716,
    "System/Platform": 17147,
-   "Tools/Debug": 11481,
    "Game/Data": 8573,
    "System/Input": 8292,
    "Services": 8058,
-   "System/Audio": 7539,
+   "System/Audio": 7643,
+   "Tools": 4158,
+   "Game": 3368,
    "System": 3241,
-   "Game": 3159,
-   "Tools": 3104,
-   "Game/Common": 1802,
+   "Game/Common": 1878,
    "System/Common": 1671,
    "Unclassified 3": 972,
    "AppInit/Windows": 740,
@@ -61,10 +61,10 @@
   "areas": {
    "view.hud": {
     "bytes": 69726,
-    "verified_bytes": 21487,
+    "verified_bytes": 23248,
     "functions": 234,
-    "verified_functions": 116,
-    "percent": 30.816
+    "verified_functions": 120,
+    "percent": 33.342
    },
    "gfx.backend": {
     "bytes": 66828,
@@ -82,24 +82,24 @@
    },
    "tools.editors": {
     "bytes": 57988,
-    "verified_bytes": 20328,
+    "verified_bytes": 21990,
     "functions": 250,
-    "verified_functions": 123,
-    "percent": 35.056
+    "verified_functions": 129,
+    "percent": 37.922
    },
    "core.debug": {
     "bytes": 57121,
-    "verified_bytes": 27953,
+    "verified_bytes": 38829,
     "functions": 202,
-    "verified_functions": 147,
-    "percent": 48.936
+    "verified_functions": 167,
+    "percent": 67.977
    },
    "sim.world": {
     "bytes": 56378,
-    "verified_bytes": 29067,
+    "verified_bytes": 29115,
     "functions": 174,
-    "verified_functions": 89,
-    "percent": 51.557
+    "verified_functions": 90,
+    "percent": 51.642
    },
    "gfx.raster": {
     "bytes": 55913,
@@ -110,10 +110,10 @@
    },
    "ui.widgets": {
     "bytes": 55790,
-    "verified_bytes": 20642,
+    "verified_bytes": 21787,
     "functions": 329,
-    "verified_functions": 169,
-    "percent": 36.999
+    "verified_functions": 176,
+    "percent": 39.052
    },
    "sim.physics": {
     "bytes": 38806,
@@ -124,24 +124,24 @@
    },
    "view.tactical": {
     "bytes": 38434,
-    "verified_bytes": 9223,
+    "verified_bytes": 9359,
     "functions": 140,
-    "verified_functions": 59,
-    "percent": 23.997
+    "verified_functions": 60,
+    "percent": 24.351
    },
    "sim.collision": {
     "bytes": 38411,
-    "verified_bytes": 21688,
+    "verified_bytes": 21988,
     "functions": 122,
-    "verified_functions": 85,
-    "percent": 56.463
+    "verified_functions": 86,
+    "percent": 57.244
    },
    "social": {
     "bytes": 35515,
-    "verified_bytes": 13148,
+    "verified_bytes": 13239,
     "functions": 125,
-    "verified_functions": 83,
-    "percent": 37.021
+    "verified_functions": 84,
+    "percent": 37.277
    },
    "view.fx": {
     "bytes": 30657,
@@ -159,17 +159,17 @@
    },
    "sim.entities": {
     "bytes": 28700,
-    "verified_bytes": 19402,
+    "verified_bytes": 19650,
     "functions": 155,
-    "verified_functions": 126,
-    "percent": 67.603
+    "verified_functions": 127,
+    "percent": 68.467
    },
    "app.bootstrap": {
     "bytes": 27558,
-    "verified_bytes": 21666,
+    "verified_bytes": 22098,
     "functions": 83,
-    "verified_functions": 70,
-    "percent": 78.62
+    "verified_functions": 72,
+    "percent": 80.187
    },
    "gfx.texture": {
     "bytes": 23996,
@@ -201,10 +201,10 @@
    },
    "net.protocol": {
     "bytes": 18207,
-    "verified_bytes": 15872,
+    "verified_bytes": 16396,
     "functions": 152,
-    "verified_functions": 143,
-    "percent": 87.175
+    "verified_functions": 144,
+    "percent": 90.053
    },
    "math.kernel": {
     "bytes": 15641,
@@ -250,10 +250,10 @@
    },
    "session.lifecycle": {
     "bytes": 11580,
-    "verified_bytes": 5395,
+    "verified_bytes": 5758,
     "functions": 69,
-    "verified_functions": 42,
-    "percent": 46.589
+    "verified_functions": 45,
+    "percent": 49.724
    },
    "input.bindings": {
     "bytes": 7899,
@@ -292,10 +292,10 @@
    },
    "audio.backend": {
     "bytes": 5212,
-    "verified_bytes": 3174,
+    "verified_bytes": 3278,
     "functions": 38,
-    "verified_functions": 23,
-    "percent": 60.898
+    "verified_functions": 24,
+    "percent": 62.893
    },
    "crypto.hash": {
     "bytes": 2992,
@@ -322,23 +322,23 @@
   "roles": {
    "presentation": {
     "bytes": 423336,
-    "verified_bytes": 171524,
-    "percent": 40.517
+    "verified_bytes": 174670,
+    "percent": 41.26
    },
    "simulation": {
     "bytes": 180779,
-    "verified_bytes": 112619,
-    "percent": 62.297
+    "verified_bytes": 113215,
+    "percent": 62.626
    },
    "tooling": {
     "bytes": 134821,
-    "verified_bytes": 65360,
-    "percent": 48.479
+    "verified_bytes": 77898,
+    "percent": 57.779
    },
    "gameplay": {
     "bytes": 82552,
-    "verified_bytes": 42545,
-    "percent": 51.537
+    "verified_bytes": 43431,
+    "percent": 52.61
    },
    "platform": {
     "bytes": 62044,
@@ -347,8 +347,8 @@
    },
    "protocol": {
     "bytes": 55521,
-    "verified_bytes": 34792,
-    "percent": 62.665
+    "verified_bytes": 35316,
+    "percent": 63.608
    },
    "engine": {
     "bytes": 47232,
@@ -363,13 +363,13 @@
   },
   "whole_program": {
    "strict": {
-    "functions": 2710,
-    "bytes": 445348,
-    "percent": 45.146
+    "functions": 2756,
+    "bytes": 461247,
+    "percent": 46.758
    },
    "provisional": {
-    "functions": 151,
-    "bytes": 44143,
+    "functions": 154,
+    "bytes": 45934,
     "classes": 15
    },
    "whole_link_exact": {
@@ -381,8 +381,8 @@
    "wle_class": {
     "functions": 142,
     "bytes": 20844,
-    "independently_verified_functions": 23,
-    "awaiting_verification_functions": 119
+    "independently_verified_functions": 26,
+    "awaiting_verification_functions": 116
    },
    "with_reloc_identity": {
     "functions": 2794,
@@ -403,37 +403,37 @@
    "as_of": "2026-12-13"
   },
   "lead": {
-   "date": "2026-12-15T03:34:06-06:00",
-   "functions": 3186,
-   "bytes": 538763,
-   "percent": 54.616,
+   "date": "2026-12-15T10:22:05-06:00",
+   "functions": 3226,
+   "bytes": 554737,
+   "percent": 56.235,
    "denominator_functions": 4392,
    "denominator_bytes": 986454,
-   "verified_functions": 2861,
-   "verified_bytes": 489491,
-   "verified_percent": 49.621,
-   "whole_program_only_functions": 325,
-   "whole_program_only_bytes": 49272,
+   "verified_functions": 2910,
+   "verified_bytes": 507181,
+   "verified_percent": 51.415,
+   "whole_program_only_functions": 316,
+   "whole_program_only_bytes": 47556,
    "bytes_by_subsystem": {
-    "Game/Simulation": 100639,
-    "Game/View": 89282,
+    "Game/Simulation": 101235,
+    "Game/View": 91043,
     "System/Graphics": 80207,
-    "System/Core": 47495,
-    "Game/Session": 39756,
+    "System/Core": 48025,
+    "Game/Session": 39925,
+    "System/UI": 28799,
     "System/Network": 28471,
-    "System/UI": 27925,
-    "Tools/InGameEditors": 21721,
-    "AppInit/AppCore": 20858,
+    "Tools/InGameEditors": 22648,
+    "Tools/Debug": 22639,
+    "AppInit/AppCore": 21290,
     "System/Platform": 17233,
-    "Tools/Debug": 13188,
-    "System/Audio": 8601,
+    "System/Audio": 8705,
     "Game/Data": 8573,
     "System/Input": 8539,
     "Services": 8058,
+    "Tools": 5244,
     "Game": 4512,
-    "Tools": 4190,
     "System": 3241,
-    "Game/Common": 1802,
+    "Game/Common": 1878,
     "System/Common": 1671,
     "Unclassified 3": 1623,
     "AppInit/Windows": 740,
@@ -444,13 +444,13 @@
    "areas": {
     "view.hud": {
      "bytes": 69726,
-     "verified_bytes": 21487,
+     "verified_bytes": 23248,
      "functions": 234,
-     "verified_functions": 116,
-     "percent": 36.322,
-     "byte_exact_bytes": 25326,
-     "byte_exact_functions": 141,
-     "verified_percent": 30.816
+     "verified_functions": 120,
+     "percent": 38.848,
+     "byte_exact_bytes": 27087,
+     "byte_exact_functions": 145,
+     "verified_percent": 33.342
     },
     "gfx.backend": {
      "bytes": 66828,
@@ -474,33 +474,33 @@
     },
     "tools.editors": {
      "bytes": 57988,
-     "verified_bytes": 20328,
+     "verified_bytes": 21990,
      "functions": 250,
-     "verified_functions": 123,
-     "percent": 40.47,
-     "byte_exact_bytes": 23468,
-     "byte_exact_functions": 145,
-     "verified_percent": 35.056
+     "verified_functions": 129,
+     "percent": 43.337,
+     "byte_exact_bytes": 25130,
+     "byte_exact_functions": 151,
+     "verified_percent": 37.922
     },
     "core.debug": {
      "bytes": 57121,
-     "verified_bytes": 27953,
+     "verified_bytes": 38829,
      "functions": 202,
-     "verified_functions": 147,
-     "percent": 53.464,
-     "byte_exact_bytes": 30539,
-     "byte_exact_functions": 162,
-     "verified_percent": 48.936
+     "verified_functions": 167,
+     "percent": 71.496,
+     "byte_exact_bytes": 40839,
+     "byte_exact_functions": 178,
+     "verified_percent": 67.977
     },
     "sim.world": {
      "bytes": 56378,
-     "verified_bytes": 29067,
+     "verified_bytes": 29115,
      "functions": 174,
-     "verified_functions": 89,
-     "percent": 55.795,
-     "byte_exact_bytes": 31456,
-     "byte_exact_functions": 103,
-     "verified_percent": 51.557
+     "verified_functions": 90,
+     "percent": 55.88,
+     "byte_exact_bytes": 31504,
+     "byte_exact_functions": 104,
+     "verified_percent": 51.642
     },
     "gfx.raster": {
      "bytes": 55913,
@@ -514,13 +514,13 @@
     },
     "ui.widgets": {
      "bytes": 55790,
-     "verified_bytes": 20642,
+     "verified_bytes": 21787,
      "functions": 329,
-     "verified_functions": 169,
-     "percent": 50.054,
-     "byte_exact_bytes": 27925,
-     "byte_exact_functions": 220,
-     "verified_percent": 36.999
+     "verified_functions": 176,
+     "percent": 51.62,
+     "byte_exact_bytes": 28799,
+     "byte_exact_functions": 225,
+     "verified_percent": 39.052
     },
     "sim.physics": {
      "bytes": 38806,
@@ -534,33 +534,33 @@
     },
     "view.tactical": {
      "bytes": 38434,
-     "verified_bytes": 9223,
+     "verified_bytes": 9359,
      "functions": 140,
-     "verified_functions": 59,
+     "verified_functions": 60,
      "percent": 43.181,
      "byte_exact_bytes": 16596,
      "byte_exact_functions": 83,
-     "verified_percent": 23.997
+     "verified_percent": 24.351
     },
     "sim.collision": {
      "bytes": 38411,
-     "verified_bytes": 21688,
+     "verified_bytes": 21988,
      "functions": 122,
-     "verified_functions": 85,
-     "percent": 57.322,
-     "byte_exact_bytes": 22018,
-     "byte_exact_functions": 87,
-     "verified_percent": 56.463
+     "verified_functions": 86,
+     "percent": 58.103,
+     "byte_exact_bytes": 22318,
+     "byte_exact_functions": 88,
+     "verified_percent": 57.244
     },
     "social": {
      "bytes": 35515,
-     "verified_bytes": 13148,
+     "verified_bytes": 13239,
      "functions": 125,
-     "verified_functions": 83,
-     "percent": 40.498,
-     "byte_exact_bytes": 14383,
-     "byte_exact_functions": 91,
-     "verified_percent": 37.021
+     "verified_functions": 84,
+     "percent": 40.755,
+     "byte_exact_bytes": 14474,
+     "byte_exact_functions": 92,
+     "verified_percent": 37.277
     },
     "view.fx": {
      "bytes": 30657,
@@ -584,23 +584,23 @@
     },
     "sim.entities": {
      "bytes": 28700,
-     "verified_bytes": 19402,
+     "verified_bytes": 19650,
      "functions": 155,
-     "verified_functions": 126,
-     "percent": 71.0,
-     "byte_exact_bytes": 20377,
-     "byte_exact_functions": 134,
-     "verified_percent": 67.603
+     "verified_functions": 127,
+     "percent": 71.864,
+     "byte_exact_bytes": 20625,
+     "byte_exact_functions": 135,
+     "verified_percent": 68.467
     },
     "app.bootstrap": {
      "bytes": 27558,
-     "verified_bytes": 21666,
+     "verified_bytes": 22098,
      "functions": 83,
-     "verified_functions": 70,
-     "percent": 78.928,
-     "byte_exact_bytes": 21751,
-     "byte_exact_functions": 71,
-     "verified_percent": 78.62
+     "verified_functions": 72,
+     "percent": 80.496,
+     "byte_exact_bytes": 22183,
+     "byte_exact_functions": 73,
+     "verified_percent": 80.187
     },
     "gfx.texture": {
      "bytes": 23996,
@@ -644,13 +644,13 @@
     },
     "net.protocol": {
      "bytes": 18207,
-     "verified_bytes": 15872,
+     "verified_bytes": 16396,
      "functions": 152,
-     "verified_functions": 143,
+     "verified_functions": 144,
      "percent": 90.053,
      "byte_exact_bytes": 16396,
      "byte_exact_functions": 144,
-     "verified_percent": 87.175
+     "verified_percent": 90.053
     },
     "math.kernel": {
      "bytes": 15641,
@@ -714,13 +714,13 @@
     },
     "session.lifecycle": {
      "bytes": 11580,
-     "verified_bytes": 5395,
+     "verified_bytes": 5758,
      "functions": 69,
-     "verified_functions": 42,
-     "percent": 52.66,
-     "byte_exact_bytes": 6098,
-     "byte_exact_functions": 47,
-     "verified_percent": 46.589
+     "verified_functions": 45,
+     "percent": 53.99,
+     "byte_exact_bytes": 6252,
+     "byte_exact_functions": 49,
+     "verified_percent": 49.724
     },
     "input.bindings": {
      "bytes": 7899,
@@ -774,13 +774,13 @@
     },
     "audio.backend": {
      "bytes": 5212,
-     "verified_bytes": 3174,
+     "verified_bytes": 3278,
      "functions": 38,
-     "verified_functions": 23,
-     "percent": 68.899,
-     "byte_exact_bytes": 3591,
-     "byte_exact_functions": 31,
-     "verified_percent": 60.898
+     "verified_functions": 24,
+     "percent": 70.894,
+     "byte_exact_bytes": 3695,
+     "byte_exact_functions": 32,
+     "verified_percent": 62.893
     },
     "crypto.hash": {
      "bytes": 2992,
@@ -817,17 +817,17 @@
   }
  },
  "exceptions": {
-  "counted_bytes": 489491,
-  "counted_functions": 2861,
-  "bytes_tier_bytes": 486972,
-  "bytes_tier_functions": 2835,
+  "counted_bytes": 507181,
+  "counted_functions": 2910,
+  "bytes_tier_bytes": 504662,
+  "bytes_tier_functions": 2884,
   "categories": [
    {
     "key": "provisional_amendment_20b",
     "label": "Shared-context rule (provisional)",
     "functions": 59,
     "bytes": 9963,
-    "percent_of_counted": 2.035,
+    "percent_of_counted": 1.964,
     "proof_tier": "byte-exact",
     "bytes_identical": true,
     "nature": "Byte-identical. These functions sit in multi-function units whose only outside helpers are functions that were already verified; those helpers ride along unchanged as shared build context and are not counted a second time. The open question is the admission rule, not the bytes.",
@@ -838,7 +838,7 @@
     "label": "Behaviour-verified (lower tier)",
     "functions": 26,
     "bytes": 2519,
-    "percent_of_counted": 0.515,
+    "percent_of_counted": 0.497,
     "proof_tier": "behaviour",
     "bytes_identical": false,
     "nature": "Not yet byte-proven. Each function was run side by side with the original on recorded inputs and gave the same results, with a control that is able to fail. Counted in the campaign figure on a lower proof tier; not part of the byte-exact tier.",
@@ -849,7 +849,7 @@
     "label": "Chosen local-variable names",
     "functions": 6,
     "bytes": 1955,
-    "percent_of_counted": 0.399,
+    "percent_of_counted": 0.385,
     "proof_tier": "byte-exact",
     "bytes_identical": true,
     "nature": "Byte-identical. The period compiler orders some stack slots by the spelling of local variable names. Where no evidence names the original variable, a name was chosen that reproduces the layout.",
@@ -858,9 +858,9 @@
    {
     "key": "invented_helpers",
     "label": "Invented helpers",
-    "functions": 79,
-    "bytes": 29518,
-    "percent_of_counted": 6.03,
+    "functions": 84,
+    "bytes": 31654,
+    "percent_of_counted": 6.241,
     "proof_tier": "byte-exact",
     "bytes_identical": true,
     "nature": "Byte-identical. The source uses a small helper the original may not have had, for example a stand-in caller that gives the compiler the right surrounding context. The helper itself is never counted.",
@@ -869,9 +869,9 @@
    {
     "key": "unnamed_global_aliases",
     "label": "References to not-yet-named globals",
-    "functions": 618,
-    "bytes": 156013,
-    "percent_of_counted": 31.872,
+    "functions": 648,
+    "bytes": 170539,
+    "percent_of_counted": 33.625,
     "proof_tier": "byte-exact",
     "bytes_identical": true,
     "nature": "Byte-identical, and every reference lands on the same address as in the original. The referenced global or function simply has no independently backed name yet.",
@@ -882,7 +882,7 @@
     "label": "Older alignment annotation",
     "functions": 4,
     "bytes": 420,
-    "percent_of_counted": 0.086,
+    "percent_of_counted": 0.083,
     "proof_tier": "byte-exact",
     "bytes_identical": true,
     "nature": "Byte-identical, but the source reproduces the stack frame with an explicit alignment annotation. A later study of frame alignment suggests the original was written differently.",
@@ -893,7 +893,7 @@
     "label": "Padded unit with verified context (provisional)",
     "functions": 3,
     "bytes": 998,
-    "percent_of_counted": 0.204,
+    "percent_of_counted": 0.197,
     "proof_tier": "byte-exact",
     "bytes_identical": true,
     "nature": "Byte-identical. A unit whose stack padding is reproduced by a mirror caller also uses an already verified helper with a custom register convention as uncounted build context.",
@@ -904,7 +904,7 @@
     "label": "Other provisional rule",
     "functions": 22,
     "bytes": 6325,
-    "percent_of_counted": 1.292,
+    "percent_of_counted": 1.247,
     "proof_tier": "byte-exact",
     "bytes_identical": true,
     "nature": "Byte-identical; admitted under a rule that is marked provisional.",
@@ -915,7 +915,7 @@
     "label": "Array-constructor owner unit (provisional)",
     "functions": 4,
     "bytes": 2211,
-    "percent_of_counted": 0.452,
+    "percent_of_counted": 0.436,
     "proof_tier": "byte-exact",
     "bytes_identical": true,
     "nature": "Byte-identical. The real owner of a compiler-generated array-construction helper is rebuilt together with its callers; the helper and one verified caller ride along as uncounted context, and four ownership controls are shown to fail when the arrangement is wrong.",
@@ -926,7 +926,7 @@
     "label": "Single function exact only under whole-program optimisation (provisional)",
     "functions": 12,
     "bytes": 7637,
-    "percent_of_counted": 1.56,
+    "percent_of_counted": 1.506,
     "proof_tier": "byte-exact",
     "bytes_identical": true,
     "nature": "Byte-identical. A single function with no custom register convention and no stack-frame demand that matches only when built with whole-program optimisation; switching that off, adding an ordinary caller and moving its data are all checked.",
@@ -937,7 +937,7 @@
     "label": "Hand-written break test (provisional)",
     "functions": 2,
     "bytes": 1167,
-    "percent_of_counted": 0.238,
+    "percent_of_counted": 0.23,
     "proof_tier": "byte-exact",
     "bytes_identical": true,
     "nature": "Byte-identical. The automatic one-character break test found nothing to change in these functions, so a committed hand-written edit inside the body is used instead and shown to break the match.",
@@ -948,7 +948,7 @@
     "label": "Chosen local-variable names, checked class (provisional)",
     "functions": 13,
     "bytes": 3028,
-    "percent_of_counted": 0.619,
+    "percent_of_counted": 0.597,
     "proof_tier": "byte-exact",
     "bytes_identical": true,
     "nature": "Byte-identical. In a few functions built without optimisation, the compiler orders stack slots by the spelling of the local variables. The names were chosen to reproduce the original layout. For each one, the same function with ordinary names is shown to differ only in that slot order, and the reason each chosen name lands where it does is recorded.",
@@ -959,7 +959,7 @@
     "label": "Unused local variables that fill the stack frame (provisional)",
     "functions": 7,
     "bytes": 3065,
-    "percent_of_counted": 0.626,
+    "percent_of_counted": 0.604,
     "proof_tier": "byte-exact",
     "bytes_identical": true,
     "nature": "Byte-identical. In a few functions built without optimisation, the original stack frame holds bytes that no instruction ever touches. The rebuilt source declares unused locals to fill them. The compiler's own debug records confirm where each one lands, the original code is shown never to address that stretch, and removing any of them breaks the match. Their types and sizes are chosen; the original only shows that the space was there.",
@@ -968,9 +968,9 @@
    {
     "key": "provisional_amendment_20e",
     "label": "Padded unit with rewritten-stack context (provisional)",
-    "functions": 1,
-    "bytes": 298,
-    "percent_of_counted": 0.061,
+    "functions": 4,
+    "bytes": 2089,
+    "percent_of_counted": 0.412,
     "proof_tier": "byte-exact",
     "bytes_identical": true,
     "nature": "Byte-identical. A padded unit uses an already verified helper, whose stack layout the compiler rewrote, as uncounted build context; building that helper differently is shown to break every caller.",
@@ -981,7 +981,7 @@
     "label": "Context carried with its own stand-in (provisional)",
     "functions": 1,
     "bytes": 1733,
-    "percent_of_counted": 0.354,
+    "percent_of_counted": 0.342,
     "proof_tier": "byte-exact",
     "bytes_identical": true,
     "nature": "Byte-identical. A verified helper rides along as uncounted context together with the stand-in it was itself verified with; the stand-in is shown to matter only for that helper, and the helper is shown to be needed.",
@@ -992,7 +992,7 @@
     "label": "Stand-in callers tied to the original (provisional)",
     "functions": 15,
     "bytes": 5676,
-    "percent_of_counted": 1.16,
+    "percent_of_counted": 1.119,
     "proof_tier": "byte-exact",
     "bytes_identical": true,
     "nature": "Byte-identical. Some functions only take their original shape when a particular caller exists. Where that caller is not rebuilt yet, a clearly marked stand-in takes its place. Each stand-in copies a fact read from the original program, and removing it breaks exactly the functions that fact explains. Stand-ins are never counted.",
@@ -1003,7 +1003,7 @@
     "label": "Single function with its own stack realignment (provisional)",
     "functions": 1,
     "bytes": 141,
-    "percent_of_counted": 0.029,
+    "percent_of_counted": 0.028,
     "proof_tier": "byte-exact",
     "bytes_identical": true,
     "nature": "Byte-identical. A single function that realigns its own stack frame and matches only under whole-program optimisation; an aligned stand-in caller is shown to change it, as the original's callers would.",
@@ -1014,7 +1014,7 @@
     "label": "Context that is not called directly (provisional)",
     "functions": 3,
     "bytes": 794,
-    "percent_of_counted": 0.162,
+    "percent_of_counted": 0.157,
     "proof_tier": "byte-exact",
     "bytes_identical": true,
     "nature": "Byte-identical. A verified helper that none of these functions calls rides along as uncounted context, because whole-program optimisation reads it through another link recorded from the original; removing it is shown to break the match.",
@@ -1025,7 +1025,7 @@
     "label": "Replaced records (provisional)",
     "functions": 5,
     "bytes": 1621,
-    "percent_of_counted": 0.331,
+    "percent_of_counted": 0.32,
     "proof_tier": "byte-exact",
     "bytes_identical": true,
     "nature": "Byte-identical. A newer proof replaced an older record: either a larger unit that contains the old one, or a fresh proof for a record whose source had gone out of date. The old records are kept verbatim in a separate file; every function is counted once.",

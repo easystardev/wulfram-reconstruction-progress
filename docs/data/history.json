@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-15T16:30:06+00:00",
+ "generated_utc": "2026-12-23T23:16:43+00:00",
  "schema": "wulfram-progress/1",
  "note": "Progress metrics only; the reconstruction itself is not published here.",
  "snapshots": [
@@ -72439,6 +72439,366 @@
      "bytes": 47232,
      "verified_bytes": 31836,
      "percent": 67.403
+    },
+    "third-party": {
+     "bytes": 169,
+     "verified_bytes": 168,
+     "percent": 99.408
+    }
+   }
+  },
+  {
+   "date": "2026-12-23T16:58:34-06:00",
+   "subject": "Verify 125 more functions adding 28,473 strict bytes and 4,519 provisional bytes",
+   "verified_functions": 3035,
+   "verified_bytes": 540173,
+   "denominator_functions": 4392,
+   "denominator_bytes": 986454,
+   "verified_bytes_percent": 54.759,
+   "verified_by_proof_tier": {
+    "BYTES": 537654,
+    "T1-diffexec": 2426,
+    "T1-oracle": 93
+   },
+   "first_party_excluding_library_rows": {
+    "percent": 56.999,
+    "numerator_bytes": 540173,
+    "denominator_bytes": 947693,
+    "functions": 4310
+   },
+   "library_tier": {
+    "percent": 86.069,
+    "exact_bytes": 260606,
+    "pending_bytes": 1200,
+    "denominator_bytes": 302789
+   },
+   "strict_counted_bytes": 489720,
+   "provisional_counted_bytes": 50453,
+   "provisional_shared_context_bytes": 13109,
+   "bytes_tier_bytes": 537654,
+   "bytes_tier_functions": 3009,
+   "verified_bytes_by_subsystem": {
+    "Game/Simulation": 103733,
+    "Game/View": 79632,
+    "System/Graphics": 77822,
+    "System/Core": 48247,
+    "Game/Session": 38093,
+    "System/Network": 29641,
+    "Tools/Debug": 27200,
+    "System/UI": 24204,
+    "AppInit/AppCore": 21416,
+    "Tools/InGameEditors": 21163,
+    "System/Platform": 17152,
+    "Game/Data": 9308,
+    "System/Input": 8292,
+    "Services": 8280,
+    "System/Audio": 7861,
+    "Tools": 5156,
+    "Game": 4088,
+    "System": 3367,
+    "Game/Common": 1878,
+    "System/Common": 1671,
+    "Unclassified 3": 972,
+    "AppInit/Windows": 740,
+    "AppInit": 153,
+    "Unclassified 4": 104
+   },
+   "areas": {
+    "view.hud": {
+     "bytes": 69726,
+     "verified_bytes": 24280,
+     "functions": 234,
+     "verified_functions": 124,
+     "percent": 34.822
+    },
+    "gfx.backend": {
+     "bytes": 66828,
+     "verified_bytes": 54957,
+     "functions": 282,
+     "verified_functions": 259,
+     "percent": 82.236
+    },
+    "view.screens": {
+     "bytes": 58444,
+     "verified_bytes": 22519,
+     "functions": 260,
+     "verified_functions": 157,
+     "percent": 38.531
+    },
+    "tools.editors": {
+     "bytes": 57988,
+     "verified_bytes": 23604,
+     "functions": 250,
+     "verified_functions": 141,
+     "percent": 40.705
+    },
+    "core.debug": {
+     "bytes": 57121,
+     "verified_bytes": 46145,
+     "functions": 202,
+     "verified_functions": 177,
+     "percent": 80.785
+    },
+    "sim.world": {
+     "bytes": 56378,
+     "verified_bytes": 29905,
+     "functions": 174,
+     "verified_functions": 92,
+     "percent": 53.044
+    },
+    "gfx.raster": {
+     "bytes": 55913,
+     "verified_bytes": 20659,
+     "functions": 208,
+     "verified_functions": 94,
+     "percent": 36.948
+    },
+    "ui.widgets": {
+     "bytes": 55790,
+     "verified_bytes": 24204,
+     "functions": 329,
+     "verified_functions": 192,
+     "percent": 43.384
+    },
+    "sim.physics": {
+     "bytes": 38806,
+     "verified_bytes": 30081,
+     "functions": 174,
+     "verified_functions": 144,
+     "percent": 77.516
+    },
+    "view.tactical": {
+     "bytes": 38434,
+     "verified_bytes": 10420,
+     "functions": 140,
+     "verified_functions": 62,
+     "percent": 27.111
+    },
+    "sim.collision": {
+     "bytes": 38411,
+     "verified_bytes": 23786,
+     "functions": 122,
+     "verified_functions": 92,
+     "percent": 61.925
+    },
+    "social": {
+     "bytes": 35515,
+     "verified_bytes": 13991,
+     "functions": 125,
+     "verified_functions": 89,
+     "percent": 39.395
+    },
+    "view.fx": {
+     "bytes": 30657,
+     "verified_bytes": 7075,
+     "functions": 116,
+     "verified_functions": 38,
+     "percent": 23.078
+    },
+    "core.concurrency": {
+     "bytes": 28893,
+     "verified_bytes": 2855,
+     "functions": 68,
+     "verified_functions": 31,
+     "percent": 9.881
+    },
+    "sim.entities": {
+     "bytes": 28700,
+     "verified_bytes": 19961,
+     "functions": 155,
+     "verified_functions": 128,
+     "percent": 69.551
+    },
+    "app.bootstrap": {
+     "bytes": 27558,
+     "verified_bytes": 22309,
+     "functions": 83,
+     "verified_functions": 73,
+     "percent": 80.953
+    },
+    "gfx.texture": {
+     "bytes": 23996,
+     "verified_bytes": 10872,
+     "functions": 126,
+     "verified_functions": 74,
+     "percent": 45.308
+    },
+    "net.replication": {
+     "bytes": 20317,
+     "verified_bytes": 9251,
+     "functions": 93,
+     "verified_functions": 60,
+     "percent": 45.533
+    },
+    "core.io": {
+     "bytes": 19930,
+     "verified_bytes": 9249,
+     "functions": 117,
+     "verified_functions": 68,
+     "percent": 46.407
+    },
+    "services.updater": {
+     "bytes": 19712,
+     "verified_bytes": 17089,
+     "functions": 120,
+     "verified_functions": 108,
+     "percent": 86.693
+    },
+    "net.protocol": {
+     "bytes": 18207,
+     "verified_bytes": 16768,
+     "functions": 152,
+     "verified_functions": 147,
+     "percent": 92.096
+    },
+    "math.kernel": {
+     "bytes": 15641,
+     "verified_bytes": 14613,
+     "functions": 101,
+     "verified_functions": 92,
+     "percent": 93.428
+    },
+    "assets.formats": {
+     "bytes": 15278,
+     "verified_bytes": 13691,
+     "functions": 66,
+     "verified_functions": 61,
+     "percent": 89.613
+    },
+    "net.session": {
+     "bytes": 14005,
+     "verified_bytes": 9557,
+     "functions": 86,
+     "verified_functions": 65,
+     "percent": 68.24
+    },
+    "input.devices": {
+     "bytes": 13219,
+     "verified_bytes": 9241,
+     "functions": 88,
+     "verified_functions": 69,
+     "percent": 69.907
+    },
+    "net.transport": {
+     "bytes": 12514,
+     "verified_bytes": 11549,
+     "functions": 78,
+     "verified_functions": 77,
+     "percent": 92.289
+    },
+    "core.runtime": {
+     "bytes": 12024,
+     "verified_bytes": 9636,
+     "functions": 125,
+     "verified_functions": 109,
+     "percent": 80.14
+    },
+    "session.lifecycle": {
+     "bytes": 11580,
+     "verified_bytes": 6600,
+     "functions": 69,
+     "verified_functions": 50,
+     "percent": 56.995
+    },
+    "input.bindings": {
+     "bytes": 7899,
+     "verified_bytes": 3056,
+     "functions": 44,
+     "verified_functions": 20,
+     "percent": 38.688
+    },
+    "platform.window": {
+     "bytes": 7418,
+     "verified_bytes": 7133,
+     "functions": 30,
+     "verified_functions": 28,
+     "percent": 96.158
+    },
+    "audio.runtime": {
+     "bytes": 6656,
+     "verified_bytes": 4526,
+     "functions": 40,
+     "verified_functions": 29,
+     "percent": 67.999
+    },
+    "view.camera": {
+     "bytes": 6436,
+     "verified_bytes": 3307,
+     "functions": 30,
+     "verified_functions": 16,
+     "percent": 51.383
+    },
+    "view.comms": {
+     "bytes": 5244,
+     "verified_bytes": 1249,
+     "functions": 25,
+     "verified_functions": 9,
+     "percent": 23.818
+    },
+    "audio.backend": {
+     "bytes": 5212,
+     "verified_bytes": 3382,
+     "functions": 38,
+     "verified_functions": 25,
+     "percent": 64.889
+    },
+    "crypto.hash": {
+     "bytes": 2992,
+     "verified_bytes": 220,
+     "functions": 7,
+     "verified_functions": 4,
+     "percent": 7.353
+    },
+    "sim.clock": {
+     "bytes": 2843,
+     "verified_bytes": 2265,
+     "functions": 34,
+     "verified_functions": 30,
+     "percent": 79.669
+    },
+    "third-party.bzip2": {
+     "bytes": 169,
+     "verified_bytes": 168,
+     "functions": 1,
+     "verified_functions": 1,
+     "percent": 99.408
+    }
+   },
+   "roles": {
+    "presentation": {
+     "bytes": 423336,
+     "verified_bytes": 187450,
+     "percent": 44.279
+    },
+    "simulation": {
+     "bytes": 180779,
+     "verified_bytes": 120611,
+     "percent": 66.717
+    },
+    "tooling": {
+     "bytes": 134821,
+     "verified_bytes": 86838,
+     "percent": 64.41
+    },
+    "gameplay": {
+     "bytes": 82552,
+     "verified_bytes": 45956,
+     "percent": 55.669
+    },
+    "platform": {
+     "bytes": 62044,
+     "verified_bytes": 30778,
+     "percent": 49.607
+    },
+    "protocol": {
+     "bytes": 55521,
+     "verified_bytes": 35796,
+     "percent": 64.473
+    },
+    "engine": {
+     "bytes": 47232,
+     "verified_bytes": 32576,
+     "percent": 68.97
     },
     "third-party": {
      "bytes": 169,

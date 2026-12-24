@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-24T12:50:50+00:00",
+ "generated_utc": "2026-12-24T20:25:02+00:00",
  "schema": "wulfram-progress/1",
  "note": "Progress metrics only; the reconstruction itself is not published here.",
  "note_waves": "Counts only. 'counted now' = bytes of the wave that are in the current verified total. label_date is the date in the wave's planning label; result_date is when its results were recorded.",
@@ -222,8 +222,8 @@
    "attempted_functions_unsized": 0,
    "exact_functions": 34,
    "exact_bytes": 4233,
-   "counted_now_functions": 37,
-   "counted_now_bytes": 4918
+   "counted_now_functions": 39,
+   "counted_now_bytes": 5391
   },
   {
    "wave": "cluster wave 8",
@@ -235,8 +235,8 @@
    "attempted_functions_unsized": 0,
    "exact_functions": 29,
    "exact_bytes": 7626,
-   "counted_now_functions": 27,
-   "counted_now_bytes": 8727
+   "counted_now_functions": 30,
+   "counted_now_bytes": 9400
   },
   {
    "wave": "cluster wave 10",
@@ -283,7 +283,7 @@
    "label_date": "2026-10-09",
    "result_date": "2026-10-07",
    "attempted_functions": 80,
-   "attempted_bytes": 18805,
+   "attempted_bytes": 18796,
    "attempted_functions_unsized": 0,
    "exact_functions": 23,
    "exact_bytes": 5621,
@@ -361,12 +361,12 @@
    "label_date": "2026-10-11",
    "result_date": "2026-10-09",
    "attempted_functions": 207,
-   "attempted_bytes": 40746,
+   "attempted_bytes": 40742,
    "attempted_functions_unsized": 0,
    "exact_functions": 106,
-   "exact_bytes": 17160,
-   "counted_now_functions": 101,
-   "counted_now_bytes": 16511
+   "exact_bytes": 17156,
+   "counted_now_functions": 103,
+   "counted_now_bytes": 16700
   },
   {
    "wave": "ready wave 5",

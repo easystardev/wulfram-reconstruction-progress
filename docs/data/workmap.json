@@ -1,14 +1,14 @@
 {
- "generated_utc": "2026-12-24T12:50:50+00:00",
+ "generated_utc": "2026-12-24T20:25:02+00:00",
  "schema": "wulfram-progress/1",
  "note": "Progress metrics only; the reconstruction itself is not published here.",
  "map_date": "2026-12-24",
- "map_verified_bytes": 569068,
+ "map_verified_bytes": 586968,
  "matches_current_snapshot": true,
- "remaining_bytes": 414536,
- "remaining_bytes_headline": 417386,
- "size_reconciliation_bytes": 2850,
- "remaining_functions": 1198,
+ "remaining_bytes": 396581,
+ "remaining_bytes_headline": 399486,
+ "size_reconciliation_bytes": 2905,
+ "remaining_functions": 1104,
  "kinds": [
   {
    "key": "plain",
@@ -52,15 +52,15 @@
   }
  ],
  "areas": [
-  "HUD & targeting",
   "Core runtime & platform",
+  "HUD & targeting",
   "World, entities & game data",
   "Game screens & states",
   "3D rendering & camera",
   "In-game editors",
-  "UI widgets & menus",
   "Social, chat & lobby",
   "Physics & collision",
+  "UI widgets & menus",
   "Visual effects",
   "Map & tactical view",
   "Networking",
@@ -74,52 +74,48 @@
   "Unattributed (no TU yet)"
  ],
  "area_by_kind_bytes": {
-  "HUD & targeting": {
-   "plain": 5762,
-   "bound_small": 1038,
-   "frame": 8576,
-   "interlinked": 28300
-  },
   "Core runtime & platform": {
    "plain": 4009,
-   "frame": 985,
-   "interlinked": 1219,
+   "frame": 866,
+   "interlinked": 514,
    "library": 36529,
    "tiny": 69
   },
+  "HUD & targeting": {
+   "plain": 5657,
+   "bound_small": 1038,
+   "bound_large": 4091,
+   "frame": 3340,
+   "interlinked": 24915
+  },
   "World, entities & game data": {
-   "plain": 11982,
-   "bound_small": 751,
-   "frame": 11898,
-   "interlinked": 11261,
+   "plain": 11678,
+   "bound_small": 591,
+   "bound_large": 150,
+   "frame": 11210,
+   "interlinked": 10540,
    "tiny": 3
   },
   "Game screens & states": {
-   "plain": 8622,
-   "bound_small": 888,
-   "frame": 11319,
-   "interlinked": 13569,
+   "plain": 9277,
+   "bound_small": 695,
+   "frame": 13047,
+   "interlinked": 10532,
    "tiny": 19
   },
   "3D rendering & camera": {
-   "plain": 2899,
+   "plain": 2820,
    "bound_small": 81,
-   "frame": 14194,
-   "interlinked": 17195
+   "bound_large": 511,
+   "frame": 13683,
+   "interlinked": 16280
   },
   "In-game editors": {
-   "plain": 3638,
-   "bound_small": 5166,
-   "frame": 12118,
-   "interlinked": 11570,
+   "plain": 5515,
+   "bound_small": 2995,
+   "frame": 10558,
+   "interlinked": 11347,
    "tiny": 5
-  },
-  "UI widgets & menus": {
-   "plain": 2612,
-   "bound_small": 2923,
-   "frame": 7919,
-   "interlinked": 12467,
-   "tiny": 6
   },
   "Social, chat & lobby": {
    "plain": 1618,
@@ -129,28 +125,35 @@
    "tiny": 8
   },
   "Physics & collision": {
-   "plain": 6189,
+   "plain": 6042,
    "object": 9654,
    "bound_small": 1267,
    "frame": 5572,
    "interlinked": 516
   },
+  "UI widgets & menus": {
+   "plain": 3160,
+   "bound_small": 2230,
+   "frame": 9925,
+   "interlinked": 7450,
+   "tiny": 6
+  },
   "Visual effects": {
-   "plain": 3352,
+   "plain": 3628,
    "bound_small": 229,
    "frame": 2695,
-   "interlinked": 16278
+   "interlinked": 15428
   },
   "Map & tactical view": {
    "plain": 1418,
-   "bound_small": 2057,
-   "frame": 4580,
-   "interlinked": 13321
+   "bound_small": 2233,
+   "frame": 4907,
+   "interlinked": 11686
   },
   "Networking": {
-   "plain": 5902,
+   "plain": 5376,
    "frame": 980,
-   "interlinked": 8763,
+   "interlinked": 8360,
    "tiny": 20
   },
   "Textures & images": {
@@ -171,21 +174,21 @@
    "plain": 1325,
    "bound_small": 2240,
    "frame": 3335,
-   "interlinked": 3640,
+   "interlinked": 3537,
    "tiny": 1
   },
   "Input & controls": {
    "plain": 1822,
-   "frame": 3731,
-   "interlinked": 2502
+   "frame": 4132,
+   "interlinked": 1343
   },
   "Startup & config": {
-   "plain": 583,
-   "frame": 1177,
+   "plain": 1360,
+   "frame": 400,
    "interlinked": 5471
   },
   "Audio & voice": {
-   "plain": 367,
+   "plain": 311,
    "frame": 2790,
    "tiny": 3
   },
@@ -196,58 +199,54 @@
    "tiny": 6
   },
   "Unattributed (no TU yet)": {
-   "plain": 248,
-   "frame": 219,
-   "interlinked": 1703
+   "plain": 500,
+   "frame": 358,
+   "interlinked": 1312
   }
  },
  "area_by_kind_functions": {
-  "HUD & targeting": {
-   "plain": 22,
-   "bound_small": 3,
-   "frame": 24,
-   "interlinked": 51
-  },
   "Core runtime & platform": {
    "plain": 12,
-   "frame": 8,
-   "interlinked": 12,
+   "frame": 7,
+   "interlinked": 4,
    "library": 77,
    "tiny": 7
   },
+  "HUD & targeting": {
+   "plain": 22,
+   "bound_small": 3,
+   "bound_large": 6,
+   "frame": 13,
+   "interlinked": 40
+  },
   "World, entities & game data": {
-   "plain": 25,
-   "bound_small": 4,
-   "frame": 36,
-   "interlinked": 41,
+   "plain": 23,
+   "bound_small": 3,
+   "bound_large": 1,
+   "frame": 32,
+   "interlinked": 38,
    "tiny": 1
   },
   "Game screens & states": {
-   "plain": 37,
-   "bound_small": 6,
-   "frame": 20,
-   "interlinked": 34,
+   "plain": 39,
+   "bound_small": 4,
+   "frame": 28,
+   "interlinked": 20,
    "tiny": 3
   },
   "3D rendering & camera": {
-   "plain": 10,
+   "plain": 9,
    "bound_small": 1,
-   "frame": 33,
-   "interlinked": 57
+   "bound_large": 2,
+   "frame": 31,
+   "interlinked": 53
   },
   "In-game editors": {
-   "plain": 20,
-   "bound_small": 9,
-   "frame": 39,
-   "interlinked": 30,
+   "plain": 19,
+   "bound_small": 7,
+   "frame": 31,
+   "interlinked": 27,
    "tiny": 1
-  },
-  "UI widgets & menus": {
-   "plain": 9,
-   "bound_small": 13,
-   "frame": 35,
-   "interlinked": 51,
-   "tiny": 2
   },
   "Social, chat & lobby": {
    "plain": 12,
@@ -257,28 +256,35 @@
    "tiny": 1
   },
   "Physics & collision": {
-   "plain": 14,
+   "plain": 13,
    "object": 19,
    "bound_small": 3,
    "frame": 21,
    "interlinked": 2
   },
+  "UI widgets & menus": {
+   "plain": 12,
+   "bound_small": 10,
+   "frame": 41,
+   "interlinked": 29,
+   "tiny": 2
+  },
   "Visual effects": {
    "plain": 9,
    "bound_small": 3,
    "frame": 7,
-   "interlinked": 51
+   "interlinked": 47
   },
   "Map & tactical view": {
    "plain": 7,
-   "bound_small": 7,
-   "frame": 12,
-   "interlinked": 35
+   "bound_small": 8,
+   "frame": 16,
+   "interlinked": 27
   },
   "Networking": {
-   "plain": 18,
+   "plain": 16,
    "frame": 5,
-   "interlinked": 22,
+   "interlinked": 20,
    "tiny": 4
   },
   "Textures & images": {
@@ -299,21 +305,21 @@
    "plain": 6,
    "bound_small": 1,
    "frame": 11,
-   "interlinked": 4,
+   "interlinked": 3,
    "tiny": 1
   },
   "Input & controls": {
    "plain": 10,
-   "frame": 19,
-   "interlinked": 11
+   "frame": 20,
+   "interlinked": 5
   },
   "Startup & config": {
-   "plain": 3,
-   "frame": 3,
+   "plain": 4,
+   "frame": 2,
    "interlinked": 9
   },
   "Audio & voice": {
-   "plain": 4,
+   "plain": 3,
    "frame": 11,
    "tiny": 1
   },
@@ -324,9 +330,9 @@
    "tiny": 1
   },
   "Unattributed (no TU yet)": {
-   "plain": 1,
-   "frame": 1,
-   "interlinked": 4
+   "plain": 2,
+   "frame": 3,
+   "interlinked": 1
   }
  },
  "readiness": [
@@ -334,115 +340,115 @@
    "key": "ready-now",
    "label": "Ready to attempt now",
    "caption": "An admissible path exists under today's rules; it is porting work.",
-   "bytes": 155557,
-   "functions": 494
+   "bytes": 171664,
+   "functions": 544
   },
   {
    "key": "plateaued",
    "label": "Stuck on a known compiler quirk",
    "caption": "Close attempts stall on a named compiler choice (register allocation, instruction order, floating-point stack order, stack-slot order, exception-handling state).",
-   "bytes": 20942,
-   "functions": 59
+   "bytes": 19946,
+   "functions": 53
   },
   {
    "key": "blocked-on-hub",
    "label": "Waiting on a shared helper",
    "caption": "Needs a heavily shared helper function (a hub) rebuilt first. Almost all of it is interlinked code, broken down by area below.",
-   "bytes": 172915,
-   "functions": 458
+   "bytes": 154371,
+   "functions": 369
   },
   {
    "key": "blocked-on-ruling",
    "label": "Waiting on a rule decision",
    "caption": "Held by a counting or process decision, not by difficulty; much of it already matches in drafts.",
-   "bytes": 65122,
-   "functions": 187
+   "bytes": 50600,
+   "functions": 138
   }
  ],
  "plateau_bytes_by_cause": {
   "floating-point stack order": 6219,
-  "register allocation": 5484,
-  "stack-slot order": 4851,
-  "instruction order": 2693,
-  "exception-handling state": 1458,
-  "other": 237
+  "register allocation": 6206,
+  "stack-slot order": 3914,
+  "instruction order": 2119,
+  "exception-handling state": 959,
+  "other": 529
  },
  "rule_decision_bytes": {
   "library code counted as game code": 39028,
-  "other process decisions": 26094
+  "other process decisions": 11572
  },
- "never_attempted_bytes": 91785,
+ "never_attempted_bytes": 93134,
  "in_draft_link_tier_bytes": 350,
  "waiting_on_hub_by_area": [
   {
    "label": "Interlinked: HUD & targeting",
    "area": "HUD & targeting",
-   "bytes": 28300,
-   "functions": 51,
-   "hubs_waited_on": 19
+   "bytes": 24915,
+   "functions": 40,
+   "hubs_waited_on": 15
   },
   {
    "label": "Interlinked: Social, chat & lobby",
    "area": "Social, chat & lobby",
    "bytes": 20301,
    "functions": 28,
-   "hubs_waited_on": 18
+   "hubs_waited_on": 16
   },
   {
    "label": "Interlinked: 3D rendering & camera",
    "area": "3D rendering & camera",
-   "bytes": 17195,
-   "functions": 57,
-   "hubs_waited_on": 25
+   "bytes": 16280,
+   "functions": 53,
+   "hubs_waited_on": 20
   },
   {
    "label": "Interlinked: Visual effects",
    "area": "Visual effects",
-   "bytes": 16278,
-   "functions": 51,
-   "hubs_waited_on": 22
+   "bytes": 15428,
+   "functions": 47,
+   "hubs_waited_on": 18
   },
   {
    "label": "Interlinked: Map & tactical view",
    "area": "Map & tactical view",
-   "bytes": 13321,
-   "functions": 35,
-   "hubs_waited_on": 16
-  },
-  {
-   "label": "Interlinked: Game screens & states",
-   "area": "Game screens & states",
-   "bytes": 12881,
-   "functions": 33,
-   "hubs_waited_on": 25
-  },
-  {
-   "label": "Interlinked: UI widgets & menus",
-   "area": "UI widgets & menus",
-   "bytes": 12467,
-   "functions": 51,
-   "hubs_waited_on": 20
+   "bytes": 11686,
+   "functions": 27,
+   "hubs_waited_on": 14
   },
   {
    "label": "Interlinked: In-game editors",
    "area": "In-game editors",
-   "bytes": 11570,
-   "functions": 30,
-   "hubs_waited_on": 18
+   "bytes": 11347,
+   "functions": 27,
+   "hubs_waited_on": 13
   },
   {
    "label": "Interlinked: World, entities & game data",
    "area": "World, entities & game data",
-   "bytes": 11261,
-   "functions": 41,
-   "hubs_waited_on": 20
+   "bytes": 10540,
+   "functions": 38,
+   "hubs_waited_on": 17
+  },
+  {
+   "label": "Interlinked: Game screens & states",
+   "area": "Game screens & states",
+   "bytes": 9844,
+   "functions": 19,
+   "hubs_waited_on": 18
   },
   {
    "label": "Interlinked: Networking",
    "area": "Networking",
-   "bytes": 8763,
-   "functions": 22,
-   "hubs_waited_on": 9
+   "bytes": 8360,
+   "functions": 20,
+   "hubs_waited_on": 8
+  },
+  {
+   "label": "Interlinked: UI widgets & menus",
+   "area": "UI widgets & menus",
+   "bytes": 7450,
+   "functions": 29,
+   "hubs_waited_on": 16
   },
   {
    "label": "Interlinked: Startup & config",
@@ -454,16 +460,9 @@
   {
    "label": "Interlinked: Debug tools & console",
    "area": "Debug tools & console",
-   "bytes": 3640,
-   "functions": 4,
-   "hubs_waited_on": 4
-  },
-  {
-   "label": "Interlinked: Input & controls",
-   "area": "Input & controls",
-   "bytes": 2502,
-   "functions": 11,
-   "hubs_waited_on": 4
+   "bytes": 3537,
+   "functions": 3,
+   "hubs_waited_on": 3
   },
   {
    "label": "Interlinked: Graphics drivers (DirectX/GDI)",
@@ -480,18 +479,25 @@
    "hubs_waited_on": 4
   },
   {
+   "label": "Interlinked: Input & controls",
+   "area": "Input & controls",
+   "bytes": 1343,
+   "functions": 5,
+   "hubs_waited_on": 1
+  },
+  {
    "label": "Interlinked: Unattributed (no TU yet)",
    "area": "Unattributed (no TU yet)",
-   "bytes": 1703,
-   "functions": 4,
-   "hubs_waited_on": 2
+   "bytes": 1312,
+   "functions": 1,
+   "hubs_waited_on": 0
   },
   {
    "label": "Interlinked: Core runtime & platform",
    "area": "Core runtime & platform",
-   "bytes": 1219,
-   "functions": 12,
-   "hubs_waited_on": 5
+   "bytes": 514,
+   "functions": 4,
+   "hubs_waited_on": 3
   },
   {
    "label": "Interlinked: Updater (CSN)",
@@ -516,36 +522,31 @@
   }
  ],
  "interlinked": {
-  "functions": 456,
-  "bytes": 172407,
-  "core_functions": 187,
-  "core_bytes": 96933,
-  "hubs": 106,
+  "functions": 367,
+  "bytes": 153863,
+  "core_functions": 115,
+  "core_bytes": 48935,
+  "hubs": 86,
   "hubs_by_home_area": [
    {
     "area": "3D rendering & camera",
-    "hubs": 20,
-    "bytes": 4935
+    "hubs": 16,
+    "bytes": 4020
    },
    {
     "area": "Visual effects",
-    "hubs": 18,
-    "bytes": 6365
+    "hubs": 15,
+    "bytes": 5868
    },
    {
     "area": "UI widgets & menus",
-    "hubs": 14,
-    "bytes": 2730
+    "hubs": 12,
+    "bytes": 2449
    },
    {
     "area": "World, entities & game data",
     "hubs": 11,
     "bytes": 2529
-   },
-   {
-    "area": "HUD & targeting",
-    "hubs": 6,
-    "bytes": 3713
    },
    {
     "area": "Social, chat & lobby",
@@ -554,18 +555,13 @@
    },
    {
     "area": "Map & tactical view",
-    "hubs": 5,
-    "bytes": 2316
+    "hubs": 4,
+    "bytes": 2198
    },
    {
-    "area": "Core runtime & platform",
-    "hubs": 5,
-    "bytes": 718
-   },
-   {
-    "area": "In-game editors",
-    "hubs": 5,
-    "bytes": 660
+    "area": "HUD & targeting",
+    "hubs": 4,
+    "bytes": 3235
    },
    {
     "area": "Networking",
@@ -573,9 +569,14 @@
     "bytes": 788
    },
    {
-    "area": "Game screens & states",
+    "area": "Core runtime & platform",
     "hubs": 3,
-    "bytes": 425
+    "bytes": 461
+   },
+   {
+    "area": "In-game editors",
+    "hubs": 3,
+    "bytes": 571
    },
    {
     "area": "Graphics drivers (DirectX/GDI)",
@@ -588,120 +589,97 @@
     "bytes": 407
    },
    {
-    "area": "Debug tools & console",
+    "area": "Game screens & states",
     "hubs": 2,
-    "bytes": 3200
+    "bytes": 315
    },
    {
-    "area": "Input & controls",
+    "area": "Debug tools & console",
     "hubs": 1,
-    "bytes": 154
-   },
-   {
-    "area": "Unattributed (no TU yet)",
-    "hubs": 1,
-    "bytes": 128
+    "bytes": 3097
    }
   ],
   "communities": [
    {
-    "name": "Social, chat & lobby A",
+    "name": "Social, chat & lobby",
     "area": "Social, chat & lobby",
     "functions": 32,
     "bytes": 28472,
-    "core_functions": 23,
+    "core_functions": 0,
     "hubs_inside": 8,
-    "hubs_waited_on": 10
+    "hubs_waited_on": 9
    },
    {
-    "name": "HUD & targeting A",
-    "area": "HUD & targeting",
-    "functions": 44,
-    "bytes": 16532,
-    "core_functions": 18,
-    "hubs_inside": 5,
+    "name": "Game screens & states",
+    "area": "Game screens & states",
+    "functions": 31,
+    "bytes": 15580,
+    "core_functions": 0,
+    "hubs_inside": 8,
     "hubs_waited_on": 8
    },
    {
     "name": "Startup & config",
     "area": "Startup & config",
-    "functions": 46,
-    "bytes": 15980,
-    "core_functions": 21,
-    "hubs_inside": 8,
-    "hubs_waited_on": 10
-   },
-   {
-    "name": "In-game editors A",
-    "area": "In-game editors",
-    "functions": 35,
-    "bytes": 15762,
-    "core_functions": 19,
-    "hubs_inside": 13,
-    "hubs_waited_on": 17
-   },
-   {
-    "name": "Debug tools & console",
-    "area": "Debug tools & console",
-    "functions": 22,
-    "bytes": 10848,
-    "core_functions": 14,
-    "hubs_inside": 1,
-    "hubs_waited_on": 8
-   },
-   {
-    "name": "3D rendering & camera A",
-    "area": "3D rendering & camera",
-    "functions": 36,
-    "bytes": 10815,
-    "core_functions": 16,
-    "hubs_inside": 11,
-    "hubs_waited_on": 11
-   },
-   {
-    "name": "Game screens & states",
-    "area": "Game screens & states",
-    "functions": 24,
-    "bytes": 10637,
-    "core_functions": 14,
+    "functions": 39,
+    "bytes": 14715,
+    "core_functions": 15,
     "hubs_inside": 5,
     "hubs_waited_on": 6
    },
    {
-    "name": "UI widgets & menus",
-    "area": "UI widgets & menus",
-    "functions": 44,
-    "bytes": 10117,
-    "core_functions": 7,
-    "hubs_inside": 6,
-    "hubs_waited_on": 7
+    "name": "Map & tactical view",
+    "area": "Map & tactical view",
+    "functions": 31,
+    "bytes": 12892,
+    "core_functions": 22,
+    "hubs_inside": 9,
+    "hubs_waited_on": 10
+   },
+   {
+    "name": "Debug tools & console",
+    "area": "Debug tools & console",
+    "functions": 28,
+    "bytes": 12401,
+    "core_functions": 20,
+    "hubs_inside": 4,
+    "hubs_waited_on": 11
+   },
+   {
+    "name": "HUD & targeting A",
+    "area": "HUD & targeting",
+    "functions": 20,
+    "bytes": 8840,
+    "core_functions": 1,
+    "hubs_inside": 2,
+    "hubs_waited_on": 2
+   },
+   {
+    "name": "In-game editors",
+    "area": "In-game editors",
+    "functions": 21,
+    "bytes": 8753,
+    "core_functions": 1,
+    "hubs_inside": 4,
+    "hubs_waited_on": 6
+   },
+   {
+    "name": "3D rendering & camera A",
+    "area": "3D rendering & camera",
+    "functions": 24,
+    "bytes": 7511,
+    "core_functions": 9,
+    "hubs_inside": 9,
+    "hubs_waited_on": 9
    },
    {
     "name": "Visual effects A",
     "area": "Visual effects",
-    "functions": 26,
-    "bytes": 9337,
-    "core_functions": 12,
-    "hubs_inside": 8,
-    "hubs_waited_on": 11
-   },
-   {
-    "name": "Social, chat & lobby B",
-    "area": "Social, chat & lobby",
-    "functions": 25,
-    "bytes": 8524,
-    "core_functions": 4,
-    "hubs_inside": 6,
-    "hubs_waited_on": 7
-   },
-   {
-    "name": "Networking",
-    "area": "Networking",
-    "functions": 29,
-    "bytes": 8241,
-    "core_functions": 12,
-    "hubs_inside": 8,
-    "hubs_waited_on": 9
+    "functions": 24,
+    "bytes": 7504,
+    "core_functions": 13,
+    "hubs_inside": 7,
+    "hubs_waited_on": 8
    },
    {
     "name": "Visual effects B",
@@ -713,6 +691,33 @@
     "hubs_waited_on": 5
    },
    {
+    "name": "Networking",
+    "area": "Networking",
+    "functions": 22,
+    "bytes": 7033,
+    "core_functions": 0,
+    "hubs_inside": 7,
+    "hubs_waited_on": 8
+   },
+   {
+    "name": "3D rendering & camera B",
+    "area": "3D rendering & camera",
+    "functions": 20,
+    "bytes": 6615,
+    "core_functions": 10,
+    "hubs_inside": 3,
+    "hubs_waited_on": 5
+   },
+   {
+    "name": "Visual effects C",
+    "area": "Visual effects",
+    "functions": 19,
+    "bytes": 6163,
+    "core_functions": 13,
+    "hubs_inside": 4,
+    "hubs_waited_on": 6
+   },
+   {
     "name": "World, entities & game data",
     "area": "World, entities & game data",
     "functions": 18,
@@ -722,28 +727,10 @@
     "hubs_waited_on": 6
    },
    {
-    "name": "In-game editors B",
-    "area": "In-game editors",
-    "functions": 16,
-    "bytes": 4583,
-    "core_functions": 0,
-    "hubs_inside": 5,
-    "hubs_waited_on": 5
-   },
-   {
-    "name": "3D rendering & camera B",
-    "area": "3D rendering & camera",
-    "functions": 15,
-    "bytes": 4055,
-    "core_functions": 12,
-    "hubs_inside": 4,
-    "hubs_waited_on": 7
-   },
-   {
     "name": "Textures & images",
     "area": "Textures & images",
-    "functions": 16,
-    "bytes": 3699,
+    "functions": 14,
+    "bytes": 3356,
     "core_functions": 1,
     "hubs_inside": 5,
     "hubs_waited_on": 5
@@ -751,11 +738,11 @@
    {
     "name": "HUD & targeting B",
     "area": "HUD & targeting",
-    "functions": 11,
-    "bytes": 2059,
-    "core_functions": 5,
-    "hubs_inside": 2,
-    "hubs_waited_on": 2
+    "functions": 7,
+    "bytes": 1282,
+    "core_functions": 1,
+    "hubs_inside": 0,
+    "hubs_waited_on": 0
    }
   ]
  },

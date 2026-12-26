@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-24T20:25:02+00:00",
+ "generated_utc": "2026-12-26T06:01:16+00:00",
  "schema": "wulfram-progress/1",
  "note": "Progress metrics only; the reconstruction itself is not published here.",
  "note_waves": "Counts only. 'counted now' = bytes of the wave that are in the current verified total. label_date is the date in the wave's planning label; result_date is when its results were recorded.",
@@ -14,8 +14,8 @@
    "attempted_functions_unsized": 0,
    "exact_functions": 38,
    "exact_bytes": 6838,
-   "counted_now_functions": 32,
-   "counted_now_bytes": 5967
+   "counted_now_functions": 36,
+   "counted_now_bytes": 7364
   },
   {
    "wave": "round 47",
@@ -27,8 +27,8 @@
    "attempted_functions_unsized": 0,
    "exact_functions": 3,
    "exact_bytes": 763,
-   "counted_now_functions": 3,
-   "counted_now_bytes": 754
+   "counted_now_functions": 5,
+   "counted_now_bytes": 937
   },
   {
    "wave": "round 49",
@@ -40,8 +40,8 @@
    "attempted_functions_unsized": 0,
    "exact_functions": 31,
    "exact_bytes": 8396,
-   "counted_now_functions": 27,
-   "counted_now_bytes": 7216
+   "counted_now_functions": 32,
+   "counted_now_bytes": 8594
   },
   {
    "wave": "round 50",
@@ -53,8 +53,8 @@
    "attempted_functions_unsized": 0,
    "exact_functions": 18,
    "exact_bytes": 5736,
-   "counted_now_functions": 28,
-   "counted_now_bytes": 8010
+   "counted_now_functions": 30,
+   "counted_now_bytes": 8169
   },
   {
    "wave": "round 51",
@@ -196,8 +196,8 @@
    "attempted_functions_unsized": 0,
    "exact_functions": 13,
    "exact_bytes": 2721,
-   "counted_now_functions": 19,
-   "counted_now_bytes": 4468
+   "counted_now_functions": 20,
+   "counted_now_bytes": 4552
   },
   {
    "wave": "round 62",
@@ -235,8 +235,8 @@
    "attempted_functions_unsized": 0,
    "exact_functions": 29,
    "exact_bytes": 7626,
-   "counted_now_functions": 30,
-   "counted_now_bytes": 9400
+   "counted_now_functions": 33,
+   "counted_now_bytes": 10257
   },
   {
    "wave": "cluster wave 10",
@@ -261,8 +261,8 @@
    "attempted_functions_unsized": 0,
    "exact_functions": 58,
    "exact_bytes": 18837,
-   "counted_now_functions": 68,
-   "counted_now_bytes": 22781
+   "counted_now_functions": 70,
+   "counted_now_bytes": 23273
   },
   {
    "wave": "cluster wave 9",
@@ -274,8 +274,8 @@
    "attempted_functions_unsized": 0,
    "exact_functions": 52,
    "exact_bytes": 13007,
-   "counted_now_functions": 51,
-   "counted_now_bytes": 12945
+   "counted_now_functions": 56,
+   "counted_now_bytes": 13793
   },
   {
    "wave": "giant attack 1",
@@ -283,7 +283,7 @@
    "label_date": "2026-10-09",
    "result_date": "2026-10-07",
    "attempted_functions": 80,
-   "attempted_bytes": 18796,
+   "attempted_bytes": 18785,
    "attempted_functions_unsized": 0,
    "exact_functions": 23,
    "exact_bytes": 5621,
@@ -309,7 +309,7 @@
    "label_date": "2026-10-10",
    "result_date": "2026-10-08",
    "attempted_functions": 105,
-   "attempted_bytes": 20301,
+   "attempted_bytes": 20281,
    "attempted_functions_unsized": 0,
    "exact_functions": 30,
    "exact_bytes": 3624,
@@ -322,7 +322,7 @@
    "label_date": "2026-10-10",
    "result_date": "2026-10-08",
    "attempted_functions": 43,
-   "attempted_bytes": 41433,
+   "attempted_bytes": 41430,
    "attempted_functions_unsized": 0,
    "exact_functions": 15,
    "exact_bytes": 16649,
@@ -339,8 +339,8 @@
    "attempted_functions_unsized": 0,
    "exact_functions": 41,
    "exact_bytes": 22497,
-   "counted_now_functions": 39,
-   "counted_now_bytes": 21595
+   "counted_now_functions": 41,
+   "counted_now_bytes": 22497
   },
   {
    "wave": "ready wave 3",

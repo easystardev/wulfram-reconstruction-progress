@@ -1,0 +1,718 @@
+{
+ "generated_utc": "2026-12-29T19:14:50+00:00",
+ "schema": "wulfram-progress/1",
+ "note": "Progress metrics only; the reconstruction itself is not published here.",
+ "functions": 3517,
+ "bytes": 641403,
+ "note_models": "Not a comparison of models. They got different work at different times, and whoever came later built on the earlier work.",
+ "definitions": {
+  "drafted": "wrote the first real draft that led to the proof",
+  "solved": "first reached the byte-exact version",
+  "proved": "produced the proof that is counted today"
+ },
+ "roles": {
+  "drafted": [
+   {
+    "model": "Claude Opus (version not recorded)",
+    "functions": 1370,
+    "bytes": 308289,
+    "log": {
+     "functions": 0,
+     "bytes": 0
+    },
+    "record": {
+     "functions": 1370,
+     "bytes": 308289
+    },
+    "unknown": {
+     "functions": 0,
+     "bytes": 0
+    }
+   },
+   {
+    "model": "Claude Opus 5.5",
+    "functions": 601,
+    "bytes": 138357,
+    "log": {
+     "functions": 516,
+     "bytes": 115743
+    },
+    "record": {
+     "functions": 85,
+     "bytes": 22614
+    },
+    "unknown": {
+     "functions": 0,
+     "bytes": 0
+    }
+   },
+   {
+    "model": "Codex GPT-6.3 Astra",
+    "functions": 110,
+    "bytes": 29825,
+    "log": {
+     "functions": 110,
+     "bytes": 29825
+    },
+    "record": {
+     "functions": 0,
+     "bytes": 0
+    },
+    "unknown": {
+     "functions": 0,
+     "bytes": 0
+    }
+   },
+   {
+    "model": "Claude Sonnet (version not recorded)",
+    "functions": 288,
+    "bytes": 26855,
+    "log": {
+     "functions": 0,
+     "bytes": 0
+    },
+    "record": {
+     "functions": 288,
+     "bytes": 26855
+    },
+    "unknown": {
+     "functions": 0,
+     "bytes": 0
+    }
+   },
+   {
+    "model": "Codex GPT-5.6 Terra",
+    "functions": 210,
+    "bytes": 20693,
+    "log": {
+     "functions": 210,
+     "bytes": 20693
+    },
+    "record": {
+     "functions": 0,
+     "bytes": 0
+    },
+    "unknown": {
+     "functions": 0,
+     "bytes": 0
+    }
+   },
+   {
+    "model": "Codex GPT-5.6 Sol",
+    "functions": 28,
+    "bytes": 8035,
+    "log": {
+     "functions": 28,
+     "bytes": 8035
+    },
+    "record": {
+     "functions": 0,
+     "bytes": 0
+    },
+    "unknown": {
+     "functions": 0,
+     "bytes": 0
+    }
+   },
+   {
+    "model": "Claude Opus 5.6",
+    "functions": 30,
+    "bytes": 5275,
+    "log": {
+     "functions": 30,
+     "bytes": 5275
+    },
+    "record": {
+     "functions": 0,
+     "bytes": 0
+    },
+    "unknown": {
+     "functions": 0,
+     "bytes": 0
+    }
+   },
+   {
+    "model": "Claude Sonnet 5.6",
+    "functions": 26,
+    "bytes": 4812,
+    "log": {
+     "functions": 26,
+     "bytes": 4812
+    },
+    "record": {
+     "functions": 0,
+     "bytes": 0
+    },
+    "unknown": {
+     "functions": 0,
+     "bytes": 0
+    }
+   },
+   {
+    "model": "Claude Sonnet 5.5",
+    "functions": 7,
+    "bytes": 1572,
+    "log": {
+     "functions": 0,
+     "bytes": 0
+    },
+    "record": {
+     "functions": 7,
+     "bytes": 1572
+    },
+    "unknown": {
+     "functions": 0,
+     "bytes": 0
+    }
+   },
+   {
+    "model": "Claude Sonnet 5",
+    "functions": 4,
+    "bytes": 587,
+    "log": {
+     "functions": 0,
+     "bytes": 0
+    },
+    "record": {
+     "functions": 4,
+     "bytes": 587
+    },
+    "unknown": {
+     "functions": 0,
+     "bytes": 0
+    }
+   },
+   {
+    "model": "Codex GPT-6 Astra",
+    "functions": 1,
+    "bytes": 76,
+    "log": {
+     "functions": 1,
+     "bytes": 76
+    },
+    "record": {
+     "functions": 0,
+     "bytes": 0
+    },
+    "unknown": {
+     "functions": 0,
+     "bytes": 0
+    }
+   },
+   {
+    "model": "Decompiler script (no model)",
+    "functions": 411,
+    "bytes": 28395,
+    "log": {
+     "functions": 0,
+     "bytes": 0
+    },
+    "record": {
+     "functions": 411,
+     "bytes": 28395
+    },
+    "unknown": {
+     "functions": 0,
+     "bytes": 0
+    }
+   },
+   {
+    "model": "Not recorded",
+    "functions": 431,
+    "bytes": 68632,
+    "log": {
+     "functions": 0,
+     "bytes": 0
+    },
+    "record": {
+     "functions": 0,
+     "bytes": 0
+    },
+    "unknown": {
+     "functions": 431,
+     "bytes": 68632
+    }
+   }
+  ],
+  "solved": [
+   {
+    "model": "Claude Opus (version not recorded)",
+    "functions": 1505,
+    "bytes": 322283,
+    "log": {
+     "functions": 0,
+     "bytes": 0
+    },
+    "record": {
+     "functions": 1505,
+     "bytes": 322283
+    },
+    "unknown": {
+     "functions": 0,
+     "bytes": 0
+    }
+   },
+   {
+    "model": "Codex GPT-6.3 Astra",
+    "functions": 350,
+    "bytes": 111029,
+    "log": {
+     "functions": 100,
+     "bytes": 20311
+    },
+    "record": {
+     "functions": 250,
+     "bytes": 90718
+    },
+    "unknown": {
+     "functions": 0,
+     "bytes": 0
+    }
+   },
+   {
+    "model": "Claude Opus 5.6",
+    "functions": 193,
+    "bytes": 48384,
+    "log": {
+     "functions": 123,
+     "bytes": 27396
+    },
+    "record": {
+     "functions": 70,
+     "bytes": 20988
+    },
+    "unknown": {
+     "functions": 0,
+     "bytes": 0
+    }
+   },
+   {
+    "model": "Claude Opus 5.5",
+    "functions": 288,
+    "bytes": 46547,
+    "log": {
+     "functions": 277,
+     "bytes": 42928
+    },
+    "record": {
+     "functions": 11,
+     "bytes": 3619
+    },
+    "unknown": {
+     "functions": 0,
+     "bytes": 0
+    }
+   },
+   {
+    "model": "Claude Sonnet (version not recorded)",
+    "functions": 288,
+    "bytes": 26855,
+    "log": {
+     "functions": 0,
+     "bytes": 0
+    },
+    "record": {
+     "functions": 288,
+     "bytes": 26855
+    },
+    "unknown": {
+     "functions": 0,
+     "bytes": 0
+    }
+   },
+   {
+    "model": "Codex GPT-5.6 Terra",
+    "functions": 173,
+    "bytes": 15480,
+    "log": {
+     "functions": 173,
+     "bytes": 15480
+    },
+    "record": {
+     "functions": 0,
+     "bytes": 0
+    },
+    "unknown": {
+     "functions": 0,
+     "bytes": 0
+    }
+   },
+   {
+    "model": "Claude Sonnet 5.6",
+    "functions": 70,
+    "bytes": 13715,
+    "log": {
+     "functions": 59,
+     "bytes": 11797
+    },
+    "record": {
+     "functions": 11,
+     "bytes": 1918
+    },
+    "unknown": {
+     "functions": 0,
+     "bytes": 0
+    }
+   },
+   {
+    "model": "Codex GPT-5.6 Sol",
+    "functions": 17,
+    "bytes": 2770,
+    "log": {
+     "functions": 17,
+     "bytes": 2770
+    },
+    "record": {
+     "functions": 0,
+     "bytes": 0
+    },
+    "unknown": {
+     "functions": 0,
+     "bytes": 0
+    }
+   },
+   {
+    "model": "Several models together",
+    "functions": 11,
+    "bytes": 2491,
+    "log": {
+     "functions": 11,
+     "bytes": 2491
+    },
+    "record": {
+     "functions": 0,
+     "bytes": 0
+    },
+    "unknown": {
+     "functions": 0,
+     "bytes": 0
+    }
+   },
+   {
+    "model": "Codex (version not recorded)",
+    "functions": 2,
+    "bytes": 1091,
+    "log": {
+     "functions": 0,
+     "bytes": 0
+    },
+    "record": {
+     "functions": 2,
+     "bytes": 1091
+    },
+    "unknown": {
+     "functions": 0,
+     "bytes": 0
+    }
+   },
+   {
+    "model": "Claude Sonnet 5.5",
+    "functions": 6,
+    "bytes": 779,
+    "log": {
+     "functions": 0,
+     "bytes": 0
+    },
+    "record": {
+     "functions": 6,
+     "bytes": 779
+    },
+    "unknown": {
+     "functions": 0,
+     "bytes": 0
+    }
+   },
+   {
+    "model": "Claude Sonnet 5",
+    "functions": 3,
+    "bytes": 307,
+    "log": {
+     "functions": 0,
+     "bytes": 0
+    },
+    "record": {
+     "functions": 3,
+     "bytes": 307
+    },
+    "unknown": {
+     "functions": 0,
+     "bytes": 0
+    }
+   },
+   {
+    "model": "Decompiler script (no model)",
+    "functions": 356,
+    "bytes": 20208,
+    "log": {
+     "functions": 0,
+     "bytes": 0
+    },
+    "record": {
+     "functions": 356,
+     "bytes": 20208
+    },
+    "unknown": {
+     "functions": 0,
+     "bytes": 0
+    }
+   },
+   {
+    "model": "Not recorded",
+    "functions": 255,
+    "bytes": 29464,
+    "log": {
+     "functions": 0,
+     "bytes": 0
+    },
+    "record": {
+     "functions": 0,
+     "bytes": 0
+    },
+    "unknown": {
+     "functions": 255,
+     "bytes": 29464
+    }
+   }
+  ],
+  "proved": [
+   {
+    "model": "Claude Opus (version not recorded)",
+    "functions": 1359,
+    "bytes": 289751,
+    "log": {
+     "functions": 0,
+     "bytes": 0
+    },
+    "record": {
+     "functions": 1359,
+     "bytes": 289751
+    },
+    "unknown": {
+     "functions": 0,
+     "bytes": 0
+    }
+   },
+   {
+    "model": "Codex GPT-6.3 Astra",
+    "functions": 451,
+    "bytes": 129008,
+    "log": {
+     "functions": 223,
+     "bytes": 62428
+    },
+    "record": {
+     "functions": 228,
+     "bytes": 66580
+    },
+    "unknown": {
+     "functions": 0,
+     "bytes": 0
+    }
+   },
+   {
+    "model": "Claude Opus 5.6",
+    "functions": 413,
+    "bytes": 87121,
+    "log": {
+     "functions": 392,
+     "bytes": 81957
+    },
+    "record": {
+     "functions": 21,
+     "bytes": 5164
+    },
+    "unknown": {
+     "functions": 0,
+     "bytes": 0
+    }
+   },
+   {
+    "model": "Claude Sonnet (version not recorded)",
+    "functions": 278,
+    "bytes": 25218,
+    "log": {
+     "functions": 0,
+     "bytes": 0
+    },
+    "record": {
+     "functions": 278,
+     "bytes": 25218
+    },
+    "unknown": {
+     "functions": 0,
+     "bytes": 0
+    }
+   },
+   {
+    "model": "Claude Sonnet 5.6",
+    "functions": 121,
+    "bytes": 22858,
+    "log": {
+     "functions": 118,
+     "bytes": 22085
+    },
+    "record": {
+     "functions": 3,
+     "bytes": 773
+    },
+    "unknown": {
+     "functions": 0,
+     "bytes": 0
+    }
+   },
+   {
+    "model": "Claude Sonnet 5.5",
+    "functions": 103,
+    "bytes": 16600,
+    "log": {
+     "functions": 97,
+     "bytes": 15821
+    },
+    "record": {
+     "functions": 6,
+     "bytes": 779
+    },
+    "unknown": {
+     "functions": 0,
+     "bytes": 0
+    }
+   },
+   {
+    "model": "Codex GPT-5.6 Terra",
+    "functions": 148,
+    "bytes": 11950,
+    "log": {
+     "functions": 49,
+     "bytes": 1763
+    },
+    "record": {
+     "functions": 99,
+     "bytes": 10187
+    },
+    "unknown": {
+     "functions": 0,
+     "bytes": 0
+    }
+   },
+   {
+    "model": "Claude Opus 5.5",
+    "functions": 34,
+    "bytes": 8573,
+    "log": {
+     "functions": 32,
+     "bytes": 8270
+    },
+    "record": {
+     "functions": 2,
+     "bytes": 303
+    },
+    "unknown": {
+     "functions": 0,
+     "bytes": 0
+    }
+   },
+   {
+    "model": "Codex GPT-5.6 Sol",
+    "functions": 15,
+    "bytes": 2461,
+    "log": {
+     "functions": 2,
+     "bytes": 230
+    },
+    "record": {
+     "functions": 13,
+     "bytes": 2231
+    },
+    "unknown": {
+     "functions": 0,
+     "bytes": 0
+    }
+   },
+   {
+    "model": "Codex (version not recorded)",
+    "functions": 2,
+    "bytes": 1091,
+    "log": {
+     "functions": 0,
+     "bytes": 0
+    },
+    "record": {
+     "functions": 2,
+     "bytes": 1091
+    },
+    "unknown": {
+     "functions": 0,
+     "bytes": 0
+    }
+   },
+   {
+    "model": "Codex GPT-6.1 Sol",
+    "functions": 6,
+    "bytes": 499,
+    "log": {
+     "functions": 6,
+     "bytes": 499
+    },
+    "record": {
+     "functions": 0,
+     "bytes": 0
+    },
+    "unknown": {
+     "functions": 0,
+     "bytes": 0
+    }
+   },
+   {
+    "model": "Claude Sonnet 5",
+    "functions": 2,
+    "bytes": 178,
+    "log": {
+     "functions": 0,
+     "bytes": 0
+    },
+    "record": {
+     "functions": 2,
+     "bytes": 178
+    },
+    "unknown": {
+     "functions": 0,
+     "bytes": 0
+    }
+   },
+   {
+    "model": "Decompiler script (no model)",
+    "functions": 36,
+    "bytes": 3807,
+    "log": {
+     "functions": 0,
+     "bytes": 0
+    },
+    "record": {
+     "functions": 36,
+     "bytes": 3807
+    },
+    "unknown": {
+     "functions": 0,
+     "bytes": 0
+    }
+   },
+   {
+    "model": "Not recorded",
+    "functions": 549,
+    "bytes": 42288,
+    "log": {
+     "functions": 0,
+     "bytes": 0
+    },
+    "record": {
+     "functions": 0,
+     "bytes": 0
+    },
+    "unknown": {
+     "functions": 549,
+     "bytes": 42288
+    }
+   }
+  ]
+ }
+}

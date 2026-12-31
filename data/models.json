@@ -1,9 +1,9 @@
 {
- "generated_utc": "2026-12-29T19:14:50+00:00",
+ "generated_utc": "2026-12-31T02:21:05+00:00",
  "schema": "wulfram-progress/1",
  "note": "Progress metrics only; the reconstruction itself is not published here.",
- "functions": 3517,
- "bytes": 641403,
+ "functions": 3544,
+ "bytes": 647367,
  "note_models": "Not a comparison of models. They got different work at different times, and whoever came later built on the earlier work.",
  "definitions": {
   "drafted": "wrote the first real draft that led to the proof",
@@ -31,15 +31,15 @@
    },
    {
     "model": "Claude Opus 5.5",
-    "functions": 601,
-    "bytes": 138357,
+    "functions": 622,
+    "bytes": 142890,
     "log": {
      "functions": 516,
      "bytes": 115743
     },
     "record": {
-     "functions": 85,
-     "bytes": 22614
+     "functions": 106,
+     "bytes": 27147
     },
     "unknown": {
      "functions": 0,
@@ -218,8 +218,8 @@
    },
    {
     "model": "Not recorded",
-    "functions": 431,
-    "bytes": 68632,
+    "functions": 437,
+    "bytes": 70063,
     "log": {
      "functions": 0,
      "bytes": 0
@@ -229,8 +229,8 @@
      "bytes": 0
     },
     "unknown": {
-     "functions": 431,
-     "bytes": 68632
+     "functions": 437,
+     "bytes": 70063
     }
    }
   ],
@@ -458,8 +458,8 @@
    },
    {
     "model": "Not recorded",
-    "functions": 255,
-    "bytes": 29464,
+    "functions": 282,
+    "bytes": 35428,
     "log": {
      "functions": 0,
      "bytes": 0
@@ -469,8 +469,8 @@
      "bytes": 0
     },
     "unknown": {
-     "functions": 255,
-     "bytes": 29464
+     "functions": 282,
+     "bytes": 35428
     }
    }
   ],
@@ -698,8 +698,8 @@
    },
    {
     "model": "Not recorded",
-    "functions": 549,
-    "bytes": 42288,
+    "functions": 576,
+    "bytes": 48252,
     "log": {
      "functions": 0,
      "bytes": 0
@@ -709,8 +709,8 @@
      "bytes": 0
     },
     "unknown": {
-     "functions": 549,
-     "bytes": 42288
+     "functions": 576,
+     "bytes": 48252
     }
    }
   ]

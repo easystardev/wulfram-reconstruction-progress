@@ -2,6 +2,7 @@
 
 One line per commit that changed the verified-bytes measurement, newest first. Subjects are sanitised (function names and addresses removed).
 
+- 2027-01-01 - 66.699% (+1.102 pt), 3579 fns - Verify 35 more functions adding 5,265 strict bytes and 5,611 provisional bytes
 - 2026-12-30 - 65.597% (+0.605 pt), 3544 fns - Verify 27 more functions adding 4,932 strict bytes and 1,032 provisional bytes
 - 2026-12-29 - 64.992% (+0.531 pt), 3517 fns - Verify 31 more functions adding 3,847 strict bytes and 1,399 provisional bytes, merging two inventory rows of one function and splitting...
 - 2026-12-28 - 64.461% (+0.886 pt), 3486 fns - Verify 44 more functions adding 5,739 strict bytes and 3,002 provisional bytes
